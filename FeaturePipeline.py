@@ -129,8 +129,7 @@ def ProfitMargin(df)->pd.DataFrame:
     output = is_netincome/is_totalRevenue
     output = pd.concat([df["filing_date"],df["ticker"],output],axis=1)
     
-
-    return
+    return output
 
 def ProfitMarginVol(df)->pd.DataFrame:
     
@@ -313,41 +312,42 @@ def add_investment_measures_advanced(df, window=12, alpha_rd=1, alpha_int=0.3, m
     g = df.groupby("ticker", group_keys=False)
 
     def _per_firm(x):
+        
+        #REMOVE BAD DATA#
+        
+        
         x = x.copy()
         x = CAPEX_VOL(x)
         x = Quality_Factors_per_firm(x)
         x= GrowthFeatures_per_firm(x)
         x= capital_return_per_firm(x)
+        x=Momentum_signals(x)
         
         return x
     
    
     def capital_return_per_firm(x):
-        
-        
-        #We are just doing the annual stuff for now #
-        wndw = 4 
-        
-        shrs = x['sharesoutstandingdiluted_is'].fillna(0.0)
-        
-        div = x["dividendspaid_cs"].fillna(0.0)
-        
-        annual_div = div.rolling(window=wndw).sum()/shrs
-        
-        shrs_net_change = x['sharesoutstandingdiluted_is'].fillna(0.0).diff().rolling(window=wndw).sum()/shrs
-        
-        ni    = x["netincome_is"].astype(float).fillna(0.0)
-        
-        current_ni = ni.diff().rolling(window=wndw).sum()
-        
-        prev_ni = ni.diff().rolling(window=wndw*2).sum()
-        
-        ni_change = (2*current_ni-prev_ni)/shrs
-        
-        total_sharesholder_proxy = annual_div+ni_change+shrs_net_change
-        
+
+        # Quarter-to-quarter only — no rolling windows, zero overlap
+
+        shrs = x['sharesoutstandingdiluted_is'].replace(0, np.nan)
+        div  = x["dividendspaid_cs"].fillna(0.0)
+        ni   = x["netincome_is"].astype(float).fillna(0.0)
+        ta   = x["totalassets_bs"].astype(float).replace(0, np.nan)
+
+        # 1) Dividend per share (this quarter)
+        div_yield = div / shrs
+
+        # 2) Share count change: buyback = negative
+        shrs_net_change = shrs / shrs.shift(1) - 1
+
+        # 3) NI change scaled by total assets (change in ROA)
+        ni_change = (ni - ni.shift(1)) / ta
+
+        total_sharesholder_proxy = div_yield + ni_change + shrs_net_change
+
         x["shareholder_return_proxy_xs"] = total_sharesholder_proxy
-        
+
         return x
         
         
@@ -476,7 +476,7 @@ def add_investment_measures_advanced(df, window=12, alpha_rd=1, alpha_int=0.3, m
         x["op_prof_xs"]         = (ebit / ta).replace([np.inf,-np.inf],np.nan)                               # FF profitability
         x["asset_growth_xs"]    = ta.pct_change(fill_method=None).clip(-5,5)                                 # Cooper et al. (2008)
         x["ocf_assets_xs"]      = (cfo / ta).replace([np.inf,-np.inf],np.nan)                                # Sloan-style cash emphasis
-        x["net_issuance_rate_xs"]= shrs.pct_change(fill_method=None).clip(-2,2)                              # Pontiff & Woodgate (2008)
+        x["net_issuance_rate_xs"]= (shrs.diff() / ta).replace([np.inf,-np.inf],np.nan).clip(-2,2)             # Pontiff & Woodgate (2008), scaled by assets
         
         
         std_debt = nz(col("shorttermdebt_bs"))
@@ -542,6 +542,62 @@ def add_investment_measures_advanced(df, window=12, alpha_rd=1, alpha_int=0.3, m
     
         return x
 
+
+    def Momentum_signals(x, wndw=4, vol_wndw=8, minp=6):
+        x = x.sort_values("filing_date", kind="stable").copy()   # same-day filings keep period order
+    
+        ta = x["totalassets_bs"].replace(0, np.nan)
+    
+        # --- core series ---
+        rev = x["totalrevenue_is"].astype(float)
+        ni  = x["netincome_is"].astype(float)
+        cogs = x.get("costofrevenue_is", np.nan)
+        sga  = x.get("sga_is", np.nan)
+        
+        ebit = x.get("ebit_is", np.nan)
+        if isinstance(ebit, pd.Series) and ebit.isna().all():
+            ebit = x.get("operatingincome_is", np.nan)
+    
+        # --- scale $ amounts by assets (as you suggested) ---
+        rev_a = (rev / ta).replace([np.inf, -np.inf], np.nan)
+        ni_a  = (ni  / ta).replace([np.inf, -np.inf], np.nan)
+        cogs_a = (cogs/ta).replace([np.inf,-np.inf],np.nan)
+        cogs_rev = (cogs/rev).replace([np.inf, -np.inf], np.nan)
+         
+        # --- growth rates (q/q) for vol-adjusted momentum ---
+        rev_g = rev.pct_change(fill_method=None).replace([np.inf, -np.inf], np.nan)
+        ni_g  = ni.pct_change(fill_method=None).replace([np.inf, -np.inf], np.nan)
+        
+        # --- 4Q "momentum": change over last 4 quarters (level-style, asset-scaled) ---
+        x["rev_mom_xs"] = (rev_a - rev_a.shift(wndw)).clip(-5, 5)
+        x["ni_mom_xs"]  = (ni_a  - ni_a.shift(wndw)).clip(-5, 5)
+        x["cogs_mom_xs"] = (cogs_a - cogs_a.shift(wndw)).clip(-5,5)
+        x["cogs_rev_mom_xs"] = (cogs_rev - cogs_rev.shift(wndw)).clip(-5,5)
+        # --- margin momentum (4Q change in margins) ---
+        gm = ((rev - cogs) / rev.replace(0, np.nan)).replace([np.inf, -np.inf], np.nan)
+        om = ((ebit) / rev.replace(0, np.nan)).replace([np.inf, -np.inf], np.nan)
+    
+        x["gm_mom_xs"] = (gm - gm.shift(wndw)).clip(-2, 2)
+        x["om_mom_xs"] = (om - om.shift(wndw)).clip(-2, 2)
+    
+        # --- vol-adjusted momentum: (avg growth over 4Q) / (rolling vol of growth) ---
+        rev_m = rev_g.rolling(wndw, min_periods=wndw).mean()
+        ni_m  = ni_g.rolling(wndw,  min_periods=wndw).mean()
+    
+        rev_v = rev_g.rolling(vol_wndw, min_periods=minp).std()
+        ni_v  = ni_g.rolling(vol_wndw,  min_periods=minp).std()
+    
+        x["rev_mom_voladj_xs"] = (rev_m / rev_v.replace(0, np.nan)).replace([np.inf, -np.inf], np.nan).clip(-5, 5)
+        x["ni_mom_voladj_xs"]  = (ni_m  / ni_v.replace(0, np.nan)).replace([np.inf, -np.inf], np.nan).clip(-5, 5)
+        
+        
+        
+        return x
+        
+        
+        
+        
+
         
     def CAPEX_VOL(x):
         capex_cf = x["capitalexpenditures_cs"].abs().fillna(0.0)
@@ -565,7 +621,7 @@ def add_investment_measures_advanced(df, window=12, alpha_rd=1, alpha_int=0.3, m
         
         dintang_adj = dintang.mask(ma_flag, 0)
 
-        # Blended economic investment (flow)
+        # Blended economic investment (flow) this is not a good factor.
         x["inv_base_xs"]    = capex_cf
         x["inv_base_RND_xs"] = capex_cf +rd
         x["inv_blended_xs"] = capex_cf + rd + dintang_adj
@@ -576,6 +632,11 @@ def add_investment_measures_advanced(df, window=12, alpha_rd=1, alpha_int=0.3, m
         inv_base_rate    = x["inv_base_xs"]    / tot_assets
         inv_base_RND_rate = x["inv_base_RND_xs"]  / tot_assets
         inv_blended_rate = x["inv_blended_xs"] / tot_assets
+
+        x["inv_base_xs"]    = x["inv_base_xs"]    / tot_assets
+        x["inv_base_RND_xs"] =  x["inv_base_RND_xs"]  / tot_assets
+        x["inv_blended_xs"] = (capex_cf + rd + dintang_adj)/ tot_assets
+        x["size_total_assets_xs"] = tot_assets
 
         # Rolling volatility (8Q std)
         x["intangeble_vol_xs"] = intangeble_rate.rolling(window,min_periods=6).std()

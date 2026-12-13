@@ -1,0 +1,2501 @@
+ticker,sic,sector,sic_description
+MSFT,7372,Technology,Services-Prepackaged Software
+NVDA,3674,Manufacturing,Semiconductors & Related Devices
+AAPL,3571,Technology,Electronic Computers
+AMZN,5961,Retail,Retail-Catalog & Mail-Order Houses
+GOOGL,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+META,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+TSLA,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+AVGO,3674,Manufacturing,Semiconductors & Related Devices
+BRK-B,6331,Financials,"Fire, Marine & Casualty Insurance"
+WMT,5331,Retail,Retail-Variety Stores
+JPM,6021,Financials,National Commercial Banks
+V,7389,Technology,"Services-Business Services, NEC"
+LLY,2834,Manufacturing,Pharmaceutical Preparations
+SPY,,Unknown,
+MA,7389,Technology,"Services-Business Services, NEC"
+NFLX,7841,Other,Services-Video Tape Rental
+ORCL,7372,Technology,Services-Prepackaged Software
+COST,5331,Retail,Retail-Variety Stores
+XOM,2911,Manufacturing,Petroleum Refining
+PG,2840,Manufacturing,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+JNJ,2834,Manufacturing,Pharmaceutical Preparations
+HD,5211,Retail,Retail-Lumber & Other Building Materials Dealers
+SAP,7372,Technology,Services-Prepackaged Software
+BAC,6021,Financials,National Commercial Banks
+ABBV,2834,Manufacturing,Pharmaceutical Preparations
+NVO,2834,Manufacturing,Pharmaceutical Preparations
+KO,2080,Manufacturing,Beverages
+ASML,3559,Manufacturing,"Special Industry Machinery, NEC"
+PLTR,7372,Technology,Services-Prepackaged Software
+BABA,7389,Technology,"Services-Business Services, NEC"
+RCIT,,Unknown,
+PM,2111,Manufacturing,Cigarettes
+TMUS,4812,Telecom,Radiotelephone Communications
+UNH,6324,Financials,Hospital & Medical Service Plans
+CRM,7372,Technology,Services-Prepackaged Software
+GE,3600,Manufacturing,Electronic & Other Electrical Equipment (No Computer Equip)
+CSCO,3576,Technology,Computer Communications Equipment
+IBM,3570,Technology,Computer & office Equipment
+WFC,6021,Financials,National Commercial Banks
+TM,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+CVX,2911,Manufacturing,Petroleum Refining
+ABT,2834,Manufacturing,Pharmaceutical Preparations
+MCD,5812,Retail,Retail-Eating  Places
+NVS,2834,Manufacturing,Pharmaceutical Preparations
+AZN,2834,Manufacturing,Pharmaceutical Preparations
+LIN,2810,Manufacturing,Industrial Inorganic Chemicals
+NOW,7372,Technology,Services-Prepackaged Software
+INTU,7372,Technology,Services-Prepackaged Software
+AXP,6199,Financials,Finance Services
+HSBC,6035,Financials,"Savings Institution, Federally Chartered"
+MS,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+QQQ,,Unknown,
+DIS,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+T,4813,Telecom,Telephone Communications (No Radiotelephone)
+ISRG,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+ACN,7389,Technology,"Services-Business Services, NEC"
+SHEL,1311,Energy,Crude Petroleum & Natural Gas
+MRK,2834,Manufacturing,Pharmaceutical Preparations
+HDB,6029,Financials,"Commercial Banks, NEC"
+GS,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+FMX,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+UBER,7389,Technology,"Services-Business Services, NEC"
+AMD,3674,Manufacturing,Semiconductors & Related Devices
+RY,6029,Financials,"Commercial Banks, NEC"
+VZ,4813,Telecom,Telephone Communications (No Radiotelephone)
+PEP,2080,Manufacturing,Beverages
+BKNG,4700,Other,Transportation Services
+RTX,3724,Manufacturing,Aircraft Engines & Engine Parts
+ADBE,7372,Technology,Services-Prepackaged Software
+BX,6282,Financials,Investment Advice
+TXN,3674,Manufacturing,Semiconductors & Related Devices
+CAT,3531,Manufacturing,Construction Machinery & Equip
+QCOM,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+PGR,6331,Financials,"Fire, Marine & Casualty Insurance"
+SCHW,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+SONY,3651,Manufacturing,Household Audio & Video Equipment
+MUFG,6029,Financials,"Commercial Banks, NEC"
+SPGI,7320,Technology,"Services-Consumer Credit Reporting, Collection Agencies"
+UL,2840,Manufacturing,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+BSX,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+BA,3721,Manufacturing,Aircraft
+TMO,3829,Manufacturing,"Measuring & Controlling Devices, NEC"
+BLK,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+AMGN,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+SYK,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+ARM,3674,Manufacturing,Semiconductors & Related Devices
+HON,3724,Manufacturing,Aircraft Engines & Engine Parts
+TJX,5651,Retail,Retail-Family Clothing Stores
+SHOP,7372,Technology,Services-Prepackaged Software
+C,6021,Financials,National Commercial Banks
+PDD,7389,Technology,"Services-Business Services, NEC"
+NEE,4911,Utilities,Electric Services
+DE,3523,Manufacturing,Farm Machinery & Equipment
+SPOT,4832,Telecom,Radio Broadcasting Stations
+DHR,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+BUD,2082,Manufacturing,Malt Beverages
+GILD,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+UNP,4011,Other,"Railroads, Line-Haul Operating"
+GEV,3600,Manufacturing,Electronic & Other Electrical Equipment (No Computer Equip)
+PFE,2834,Manufacturing,Pharmaceutical Preparations
+ADP,7374,Technology,Services-Computer Processing & Data Preparation
+APP,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+AMAT,3674,Manufacturing,Semiconductors & Related Devices
+CMCSA,4841,Telecom,Cable & Other Pay Television Services
+TTE,1311,Energy,Crude Petroleum & Natural Gas
+MELI,7389,Technology,"Services-Business Services, NEC"
+ETN,3590,Manufacturing,Misc Industrial & Commercial Machinery & Equipment
+SNY,2834,Manufacturing,Pharmaceutical Preparations
+LOW,5211,Retail,Retail-Lumber & Other Building Materials Dealers
+HTHIY,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+BHP,1000,Energy,Metal Mining
+PANW,3577,Technology,"Computer Peripheral Equipment, NEC"
+COF,6021,Financials,National Commercial Banks
+IBN,6029,Financials,"Commercial Banks, NEC"
+RTNTF,1000,Energy,Metal Mining
+TD,6029,Financials,"Commercial Banks, NEC"
+SAN,6029,Financials,"Commercial Banks, NEC"
+CRWD,7372,Technology,Services-Prepackaged Software
+ANET,3576,Technology,Computer Communications Equipment
+CB,6331,Financials,"Fire, Marine & Casualty Insurance"
+VRTX,2834,Manufacturing,Pharmaceutical Preparations
+MMC,6411,Financials,"Insurance Agents, Brokers & Service"
+KKR,6282,Financials,Investment Advice
+CFRUY,,Unknown,
+LMT,3760,Manufacturing,Guided Missiles & Space Vehicles & Parts
+MU,3674,Manufacturing,Semiconductors & Related Devices
+LRCX,3559,Manufacturing,"Special Industry Machinery, NEC"
+ADI,3674,Manufacturing,Semiconductors & Related Devices
+COP,2911,Manufacturing,Petroleum Refining
+APH,3678,Manufacturing,Electronic Connectors
+KLAC,3827,Manufacturing,Optical Instruments & Lenses
+MDT,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+CME,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+ICE,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+UBS,6021,Financials,National Commercial Banks
+MSTR,6199,Financials,Finance Services
+RELX,7389,Technology,"Services-Business Services, NEC"
+MO,2111,Manufacturing,Cigarettes
+PLD,6798,Financials,Real Estate Investment Trusts
+ENB,4610,Other,Pipe Lines (No Natural Gas)
+AMT,6798,Financials,Real Estate Investment Trusts
+WELL,6798,Financials,Real Estate Investment Trusts
+BTI,2111,Manufacturing,Cigarettes
+RIO,1000,Energy,Metal Mining
+BNPQY,,Unknown,
+SE,7380,Technology,Services-Miscellaneous Business Services
+SMFG,6029,Financials,"Commercial Banks, NEC"
+CEG,4911,Utilities,Electric Services
+SO,4911,Utilities,Electric Services
+TT,3822,Manufacturing,Auto Controls For Regulating Residential & Comml Environments
+SBUX,5810,Retail,Retail-Eating & Drinking Places
+WM,4953,Other,Refuse Systems
+BMY,2834,Manufacturing,Pharmaceutical Preparations
+BAM,6282,Financials,Investment Advice
+HCA,8062,Health Services,"Services-General Medical & Surgical Hospitals, NEC"
+CTAS,2320,Manufacturing,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+NKE,3021,Manufacturing,Rubber & Plastics Footwear
+BN,6512,Financials,Opeators of  Nonresidential Buildings
+MCK,5122,Wholesale,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+TRI,2741,Manufacturing,Miscellaneous Publishing
+IBKR,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+SHW,5200,Retail,"Retail-Building Materials, Hardware, Garden Supply"
+INTC,3674,Manufacturing,Semiconductors & Related Devices
+DUK,4931,Utilities,Electric & Other Services Combined
+FI,,Unknown,
+DASH,7389,Technology,"Services-Business Services, NEC"
+AJG,6411,Financials,"Insurance Agents, Brokers & Service"
+MCO,7320,Technology,"Services-Consumer Credit Reporting, Collection Agencies"
+BBVA,6029,Financials,"Commercial Banks, NEC"
+MDLZ,2000,Manufacturing,Food and Kindred Products
+EQIX,6798,Financials,Real Estate Investment Trusts
+ELV,6324,Financials,Hospital & Medical Service Plans
+PH,3490,Manufacturing,Miscellaneous Fabricated Metal Products
+RACE,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+CDNS,7372,Technology,Services-Prepackaged Software
+CI,6324,Financials,Hospital & Medical Service Plans
+TDG,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+UPS,4210,Other,Trucking & Courier Services (No Air)
+FTNT,3577,Technology,"Computer Peripheral Equipment, NEC"
+MMM,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+ABNB,7340,Technology,Services-To Dwellings & Other Buildings
+RSG,4953,Other,Refuse Systems
+GSK,2834,Manufacturing,Pharmaceutical Preparations
+GLD,6221,Financials,Commodity Contracts Brokers & Dealers
+CVS,5912,Retail,Retail-Drug Stores and Proprietary Stores
+NTES,7372,Technology,Services-Prepackaged Software
+BMO,6029,Financials,"Commercial Banks, NEC"
+AON,6411,Financials,"Insurance Agents, Brokers & Service"
+DELL,3571,Technology,Electronic Computers
+ORLY,5531,Retail,Retail-Auto & Home Supply Stores
+SNPS,7372,Technology,Services-Prepackaged Software
+BAESY,,Unknown,
+INFY,7371,Technology,Services-Computer Programming Services
+CP,4011,Other,"Railroads, Line-Haul Operating"
+APO,6282,Financials,Investment Advice
+BP,2911,Manufacturing,Petroleum Refining
+CL,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+ECL,2840,Manufacturing,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+SCCO,1000,Energy,Metal Mining
+WMB,4922,Utilities,Natural Gas Transmission
+ZTS,2834,Manufacturing,Pharmaceutical Preparations
+GD,3730,Manufacturing,Ship & Boat Building & Repairing
+PBR,1311,Energy,Crude Petroleum & Natural Gas
+MAR,7011,Leisure,Hotels & Motels
+ITW,3560,Manufacturing,General Industrial Machinery & Equipment
+NGG,4922,Utilities,Natural Gas Transmission
+MSI,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+PYPL,7389,Technology,"Services-Business Services, NEC"
+MFG,6021,Financials,National Commercial Banks
+PNC,6021,Financials,National Commercial Banks
+HWM,3350,Manufacturing,Rolling Drawing & Extruding of  Nonferrous Metals
+RCL,4400,Other,Water Transportation
+NOC,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+SNOW,7372,Technology,Services-Prepackaged Software
+EPD,4922,Utilities,Natural Gas Transmission
+USB,6021,Financials,National Commercial Banks
+EMR,3600,Manufacturing,Electronic & Other Electrical Equipment (No Computer Equip)
+CMG,5812,Retail,Retail-Eating  Places
+ITUB,6022,Financials,State Commercial Banks
+CNI,4011,Other,"Railroads, Line-Haul Operating"
+JCI,3585,Manufacturing,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+COIN,6199,Financials,Finance Services
+EQNR,2911,Manufacturing,Petroleum Refining
+BNS,6022,Financials,State Commercial Banks
+CNQ,1311,Energy,Crude Petroleum & Natural Gas
+CM,6029,Financials,"Commercial Banks, NEC"
+ADSK,7372,Technology,Services-Prepackaged Software
+BK,6022,Financials,State Commercial Banks
+REGN,2834,Manufacturing,Pharmaceutical Preparations
+WDAY,7374,Technology,Services-Computer Processing & Data Preparation
+ING,6029,Financials,"Commercial Banks, NEC"
+AZO,5531,Retail,Retail-Auto & Home Supply Stores
+BCS,6029,Financials,"Commercial Banks, NEC"
+CRH,3241,Manufacturing,"Cement, Hydraulic"
+LYG,6029,Financials,"Commercial Banks, NEC"
+KMI,4922,Utilities,Natural Gas Transmission
+MNST,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+TRV,6331,Financials,"Fire, Marine & Casualty Insurance"
+ROP,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+CARR,3585,Manufacturing,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+ET,4922,Utilities,Natural Gas Transmission
+APD,2810,Manufacturing,Industrial Inorganic Chemicals
+SPG,6798,Financials,Real Estate Investment Trusts
+IAU,6221,Financials,Commodity Contracts Brokers & Dealers
+EOG,1311,Energy,Crude Petroleum & Natural Gas
+DEO,2080,Manufacturing,Beverages
+HLT,7011,Leisure,Hotels & Motels
+AEM,1040,Energy,Gold and Silver Ores
+CSX,4011,Other,"Railroads, Line-Haul Operating"
+GBTC,6221,Financials,Commodity Contracts Brokers & Dealers
+NEM,1040,Energy,Gold and Silver Ores
+NU,6199,Financials,Finance Services
+UNVGY,,Unknown,
+AXON,3480,Manufacturing,"Ordnance & Accessories, (No Vehicles/Guided Missiles)"
+DLR,6798,Financials,Real Estate Investment Trusts
+RBLX,7372,Technology,Services-Prepackaged Software
+HOOD,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+NWG,6029,Financials,"Commercial Banks, NEC"
+PAYX,8700,Health Services,"Services-Engineering, Accounting, Research, Management"
+CRWV,7372,Technology,Services-Prepackaged Software
+CHTR,4841,Telecom,Cable & Other Pay Television Services
+NET,7372,Technology,Services-Prepackaged Software
+MRVL,3674,Manufacturing,Semiconductors & Related Devices
+COR,5122,Wholesale,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+FCX,1000,Energy,Metal Mining
+TEAM,7372,Technology,Services-Prepackaged Software
+BMWKY,8880,Health Services,American Depositary Receipts
+AFL,6321,Financials,Accident & Health Insurance
+VST,4911,Utilities,Electric Services
+NSC,4011,Other,"Railroads, Line-Haul Operating"
+MFC,6311,Financials,Life Insurance
+ALL,6331,Financials,"Fire, Marine & Casualty Insurance"
+AEP,4911,Utilities,Electric Services
+ARES,6282,Financials,Investment Advice
+DB,6022,Financials,State Commercial Banks
+PSA,6798,Financials,Real Estate Investment Trusts
+AMX,4813,Telecom,Telephone Communications (No Radiotelephone)
+MET,6311,Financials,Life Insurance
+TRP,4922,Utilities,Natural Gas Transmission
+FDX,4513,Other,Air Courier Services
+GWW,5000,Wholesale,Wholesale-Durable Goods
+PTCAY,8880,Health Services,American Depositary Receipts
+MPLX,4610,Other,Pipe Lines (No Natural Gas)
+TFC,6021,Financials,National Commercial Banks
+LNG,4924,Utilities,Natural Gas Distribution
+CPNG,5961,Retail,Retail-Catalog & Mail-Order Houses
+IFNNY,3674,Manufacturing,Semiconductors & Related Devices
+HLN,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+OKE,4923,Utilities,Natural Gas Transmisison & Distribution
+WCN,4953,Other,Refuse Systems
+SRE,4932,Utilities,Gas & Other Services Combined
+PWR,1731,Other,Electrical Work
+CPRT,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+O,6798,Financials,Real Estate Investment Trusts
+NXPI,3674,Manufacturing,Semiconductors & Related Devices
+BDX,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+PCAR,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+MPC,2911,Manufacturing,Petroleum Refining
+AMP,6282,Financials,Investment Advice
+CTVA,0100,Other,Agricultural Production-Crops
+AIG,6331,Financials,"Fire, Marine & Casualty Insurance"
+TEL,5065,Wholesale,"Wholesale-Electronic Parts & Equipment, NEC"
+NDAQ,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+FAST,5200,Retail,"Retail-Building Materials, Hardware, Garden Supply"
+D,4911,Utilities,Electric Services
+KMB,2670,Manufacturing,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+GM,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+URI,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+JD,5990,Retail,"Retail-Retail Stores, NEC"
+PSX,2911,Manufacturing,Petroleum Refining
+ROST,5651,Retail,Retail-Family Clothing Stores
+TAK,2834,Manufacturing,Pharmaceutical Preparations
+LHX,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+SLB,1389,Energy,"Oil & Gas Field Services, NEC"
+KVUE,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+EW,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+KR,5411,Retail,Retail-Grocery Stores
+E,1311,Energy,Crude Petroleum & Natural Gas
+CMI,3510,Manufacturing,Engines & Turbines
+KDP,2080,Manufacturing,Beverages
+VRSK,7374,Technology,Services-Computer Processing & Data Preparation
+SU,2911,Manufacturing,Petroleum Refining
+TGT,5331,Retail,Retail-Variety Stores
+MSCI,7389,Technology,"Services-Business Services, NEC"
+EXC,4931,Utilities,Electric & Other Services Combined
+FLUT,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+CCI,6798,Financials,Real Estate Investment Trusts
+ALC,3851,Manufacturing,Ophthalmic Goods
+GLW,3357,Manufacturing,Drawing & Insulating of  Nonferrous Wire
+FIS,7389,Technology,"Services-Business Services, NEC"
+WTKWY,,Unknown,
+TTWO,7372,Technology,Services-Prepackaged Software
+HMC,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+VRT,3679,Manufacturing,"Electronic Components, NEC"
+AME,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+TCOM,7389,Technology,"Services-Business Services, NEC"
+IDXX,2835,Manufacturing,In Vitro & In Vivo Diagnostic Substances
+CCEP,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+OXY,1311,Energy,Crude Petroleum & Natural Gas
+F,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+HES,2911,Manufacturing,Petroleum Refining
+DDOG,7372,Technology,Services-Prepackaged Software
+VALE,1000,Energy,Metal Mining
+VLO,2911,Manufacturing,Petroleum Refining
+FANG,1311,Energy,Crude Petroleum & Natural Gas
+YUM,5812,Retail,Retail-Eating  Places
+FICO,7389,Technology,"Services-Business Services, NEC"
+XEL,4931,Utilities,Electric & Other Services Combined
+CTSH,7371,Technology,Services-Computer Programming Services
+BSBR,6029,Financials,"Commercial Banks, NEC"
+ZS,7371,Technology,Services-Computer Programming Services
+WPM,1040,Energy,Gold and Silver Ores
+NTDTY,,Unknown,
+PEG,4931,Utilities,Electric & Other Services Combined
+GRMN,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+ABEV,2080,Manufacturing,Beverages
+VEEV,7372,Technology,Services-Prepackaged Software
+LULU,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+XYZ,7372,Technology,Services-Prepackaged Software
+FRFHF,6331,Financials,"Fire, Marine & Casualty Insurance"
+FER,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+OTIS,3600,Manufacturing,Electronic & Other Electrical Equipment (No Computer Equip)
+TTD,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+CVNA,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+ALNY,2834,Manufacturing,Pharmaceutical Preparations
+PCG,4931,Utilities,Electric & Other Services Combined
+ATEYY,3674,Manufacturing,Semiconductors & Related Devices
+CBRE,6500,Financials,Real Estate
+IMO,2911,Manufacturing,Petroleum Refining
+HIG,6331,Financials,"Fire, Marine & Casualty Insurance"
+ED,4931,Utilities,Electric & Other Services Combined
+EA,7372,Technology,Services-Prepackaged Software
+PRU,6311,Financials,Life Insurance
+FERG,5070,Wholesale,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies
+CAH,5122,Wholesale,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+BKR,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+SLF,6311,Financials,Life Insurance
+CHLSY,,Unknown,
+ETR,4911,Utilities,Electric Services
+DHI,1531,Other,Operative Builders
+RMD,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+ARGX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+HEI,3724,Manufacturing,Aircraft Engines & Engine Parts
+GWLIF,6311,Financials,Life Insurance
+ROK,3829,Manufacturing,"Measuring & Controlling Devices, NEC"
+ACGL,6331,Financials,"Fire, Marine & Casualty Insurance"
+SYY,5140,Wholesale,Wholesale-Groceries & Related Products
+TRGP,4922,Utilities,Natural Gas Transmission
+VMC,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+WAB,3743,Manufacturing,Railroad Equipment
+ODFL,4213,Other,Trucking (No Local)
+CHT,4812,Telecom,Radiotelephone Communications
+DIA,,Unknown,
+DXCM,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+IT,8741,Health Services,Services-Management Services
+WEC,4931,Utilities,Electric & Other Services Combined
+VICI,6798,Financials,Real Estate Investment Trusts
+MLM,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+EBAY,7389,Technology,"Services-Business Services, NEC"
+EQT,1311,Energy,Crude Petroleum & Natural Gas
+IR,3560,Manufacturing,General Industrial Machinery & Equipment
+B,1040,Energy,Gold and Silver Ores
+EXR,6798,Financials,Real Estate Investment Trusts
+HUBS,7372,Technology,Services-Prepackaged Software
+QSR,5812,Retail,Retail-Eating  Places
+LYV,7900,Leisure,Services-Amusement & Recreation Services
+EFX,7320,Technology,"Services-Consumer Credit Reporting, Collection Agencies"
+FNV,1040,Energy,Gold and Silver Ores
+GEHC,3844,Manufacturing,X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+MPWR,3674,Manufacturing,Semiconductors & Related Devices
+BRO,6411,Financials,"Insurance Agents, Brokers & Service"
+STZ,2080,Manufacturing,Beverages
+A,3826,Manufacturing,Laboratory Analytical Instruments
+TW,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+DAL,4512,Other,"Air Transportation, Scheduled"
+HSY,2060,Manufacturing,Sugar & Confectionery Products
+CSGP,7389,Technology,"Services-Business Services, NEC"
+KHC,2030,Manufacturing,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+MCHP,3674,Manufacturing,Semiconductors & Related Devices
+CCL,4400,Other,Water Transportation
+WTW,6411,Financials,"Insurance Agents, Brokers & Service"
+LPLA,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+XYL,3561,Manufacturing,Pumps & Pumping Equipment
+NRG,4911,Utilities,Electric Services
+MDY,,Unknown,
+GALDY,,Unknown,
+WIT,7371,Technology,Services-Computer Programming Services
+ANSS,7372,Technology,Services-Prepackaged Software
+RYAAY,4512,Other,"Air Transportation, Scheduled"
+TEF,4813,Telecom,Telephone Communications (No Radiotelephone)
+RJF,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+STLA,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+MTB,6022,Financials,State Commercial Banks
+GIS,2040,Manufacturing,Grain Mill Products
+NTR,2870,Manufacturing,Agricultural Chemicals
+OWL,6282,Financials,Investment Advice
+NOK,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+PUK,6311,Financials,Life Insurance
+ERIC,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+VTR,6798,Financials,Real Estate Investment Trusts
+DSFIY,,Unknown,
+AVB,6798,Financials,Real Estate Investment Trusts
+VG,4924,Utilities,Natural Gas Distribution
+BIDU,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+IRM,6798,Financials,Real Estate Investment Trusts
+LVS,7011,Leisure,Hotels & Motels
+K,2040,Manufacturing,Grain Mill Products
+DD,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+LI,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+CQP,4924,Utilities,Natural Gas Distribution
+TPL,6792,Financials,Oil Royalty Traders
+BR,7389,Technology,"Services-Business Services, NEC"
+CNC,6324,Financials,Hospital & Medical Service Plans
+DTE,4911,Utilities,Electric Services
+KEYS,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+WRB,6331,Financials,"Fire, Marine & Casualty Insurance"
+ONC,2834,Manufacturing,Pharmaceutical Preparations
+STT,6022,Financials,State Commercial Banks
+LEN,1520,Other,General Bldg Contractors - Residential Bldgs
+ROL,7340,Technology,Services-To Dwellings & Other Buildings
+HUM,6324,Financials,Hospital & Medical Service Plans
+EXE,1311,Energy,Crude Petroleum & Natural Gas
+AMKBY,,Unknown,
+AWK,4941,Utilities,Water Supply
+BBD,6022,Financials,State Commercial Banks
+TME,4832,Telecom,Radio Broadcasting Stations
+PUBGY,,Unknown,
+KB,6029,Financials,"Commercial Banks, NEC"
+WDS,1311,Energy,Crude Petroleum & Natural Gas
+FUJIY,,Unknown,
+EQR,6798,Financials,Real Estate Investment Trusts
+CCJ,1090,Energy,Miscellaneous Metal Ores
+IOT,7373,Technology,Services-Computer Integrated Systems Design
+TSCO,5200,Retail,"Retail-Building Materials, Hardware, Garden Supply"
+RKT,6162,Financials,Mortgage Bankers & Loan Correspondents
+HPQ,3570,Technology,Computer & office Equipment
+AEE,4931,Utilities,Electric & Other Services Combined
+YAHOY,,Unknown,
+VOD,4812,Telecom,Radiotelephone Communications
+CUK,4400,Other,Water Transportation
+GDDY,7373,Technology,Services-Computer Integrated Systems Design
+FITB,6022,Financials,State Commercial Banks
+SMCI,3571,Technology,Electronic Computers
+NUE,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+VRSN,7371,Technology,Services-Computer Programming Services
+IP,2621,Manufacturing,Paper Mills
+UAL,4512,Other,"Air Transportation, Scheduled"
+PPL,4911,Utilities,Electric Services
+PPG,2851,Manufacturing,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+VLTO,3825,Manufacturing,Instruments For Meas & Testing of  Electricity & Elec Signals
+STX,3572,Technology,Computer Storage Devices
+DRI,5812,Retail,Retail-Eating  Places
+WBD,4841,Telecom,Cable & Other Pay Television Services
+TYL,7372,Technology,Services-Prepackaged Software
+DOV,3530,Manufacturing,"Construction, Mining & Materials Handling Machinery & Equip"
+CVE,1311,Energy,Crude Petroleum & Natural Gas
+TOST,7374,Technology,Services-Computer Processing & Data Preparation
+UI,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+ATO,4924,Utilities,Natural Gas Distribution
+CHKP,7372,Technology,Services-Prepackaged Software
+SBAC,6798,Financials,Real Estate Investment Trusts
+TU,4812,Telecom,Radiotelephone Communications
+FCNCA,6022,Financials,State Commercial Banks
+FTV,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+CDW,5961,Retail,Retail-Catalog & Mail-Order Houses
+GIB,8742,Health Services,Services-Management Consulting Services
+CNP,4911,Utilities,Electric Services
+FOXA,4833,Telecom,Television Broadcasting Stations
+CHD,2840,Manufacturing,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+MKL,6331,Financials,"Fire, Marine & Casualty Insurance"
+MTD,3826,Manufacturing,Laboratory Analytical Instruments
+STE,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+FTS,4911,Utilities,Electric Services
+ZM,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+IQV,8731,Health Services,Services-Commercial Physical & Biological Research
+EL,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+DUOL,7372,Technology,Services-Prepackaged Software
+IX,6159,Financials,Miscellaneous Business Credit Institution
+CBOE,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+FE,4911,Utilities,Electric Services
+TYHOY,,Unknown,
+MT,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+BNTX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+CPAY,7389,Technology,"Services-Business Services, NEC"
+HPE,3570,Technology,Computer & office Equipment
+ADM,2070,Manufacturing,Fats & Oils
+CINF,6331,Financials,"Fire, Marine & Casualty Insurance"
+TDY,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+ES,4911,Utilities,Electric Services
+SW,2650,Manufacturing,Paperboard Containers & Boxes
+DIDIY,7389,Technology,"Services-Business Services, NEC"
+PODD,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+NJDCY,3621,Manufacturing,Motors & Generators
+PHYS,6221,Financials,Commodity Contracts Brokers & Dealers
+STM,3674,Manufacturing,Semiconductors & Related Devices
+SYF,6199,Financials,Finance Services
+AU,1040,Energy,Gold and Silver Ores
+BEKE,6531,Financials,Real Estate Agents & Managers (For Others)
+PBA,1382,Energy,Oil & Gas Field Exploration Services
+NTRA,8071,Health Services,Services-Medical Laboratories
+HKHHY,,Unknown,
+DG,5331,Retail,Retail-Variety Stores
+PHG,3844,Manufacturing,X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+EXPE,4700,Other,Transportation Services
+PINS,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+WAT,3826,Manufacturing,Laboratory Analytical Instruments
+SDZNY,,Unknown,
+EIX,4911,Utilities,Electric Services
+NTNX,7372,Technology,Services-Prepackaged Software
+ASX,3674,Manufacturing,Semiconductors & Related Devices
+HUBB,3670,Manufacturing,Electronic Components & Accessories
+EME,1731,Other,Electrical Work
+AS,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+NTRS,6022,Financials,State Commercial Banks
+TROW,6282,Financials,Investment Advice
+CKHGF,,Unknown,
+TELNY,4813,Telecom,Telephone Communications (No Radiotelephone)
+AMCR,3990,Manufacturing,Miscellaneous Manufacturing Industries
+AER,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+NTAP,3572,Technology,Computer Storage Devices
+LH,8071,Health Services,Services-Medical Laboratories
+GFS,3674,Manufacturing,Semiconductors & Related Devices
+NVR,1531,Other,Operative Builders
+KOF,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+CMS,4931,Utilities,Electric & Other Services Combined
+TEVA,2834,Manufacturing,Pharmaceutical Preparations
+GRAB,7389,Technology,"Services-Business Services, NEC"
+WSM,5700,Retail,"Retail-Home Furniture, Furnishings & Equipment Stores"
+INVH,6510,Financials,Real Estate Operators (No Developers) & Lessors
+GFI,1040,Energy,Gold and Silver Ores
+PTC,7372,Technology,Services-Prepackaged Software
+LII,3585,Manufacturing,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+DOW,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+SHG,6021,Financials,National Commercial Banks
+SSNC,7372,Technology,Services-Prepackaged Software
+DVN,1311,Energy,Crude Petroleum & Natural Gas
+TSN,2015,Manufacturing,Poultry Slaughtering and Processing
+VIK,4400,Other,Water Transportation
+PHM,1531,Other,Operative Builders
+BCE,4813,Telecom,Telephone Communications (No Radiotelephone)
+UMC,3674,Manufacturing,Semiconductors & Related Devices
+RBA,7389,Technology,"Services-Business Services, NEC"
+ONON,3021,Manufacturing,Rubber & Plastics Footwear
+SMMT,2834,Manufacturing,Pharmaceutical Preparations
+RDDT,7374,Technology,Services-Computer Processing & Data Preparation
+RF,6021,Financials,National Commercial Banks
+IFF,2860,Manufacturing,Industrial Organic Chemicals
+LDOS,7373,Technology,Services-Computer Integrated Systems Design
+MKC,2090,Manufacturing,Miscellaneous Food Preparations & Kindred Products
+DGX,8071,Health Services,Services-Medical Laboratories
+ESS,6798,Financials,Real Estate Investment Trusts
+STLD,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+ULTA,5990,Retail,"Retail-Retail Stores, NEC"
+CYBR,7372,Technology,Services-Prepackaged Software
+TECK,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+CTRA,1311,Energy,Crude Petroleum & Natural Gas
+OKTA,7372,Technology,Services-Prepackaged Software
+DLTR,5331,Retail,Retail-Variety Stores
+BIIB,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+LUV,4512,Other,"Air Transportation, Scheduled"
+WY,6798,Financials,Real Estate Investment Trusts
+L,6331,Financials,"Fire, Marine & Casualty Insurance"
+MAA,6798,Financials,Real Estate Investment Trusts
+ERIE,6411,Financials,"Insurance Agents, Brokers & Service"
+XPEV,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+RPRX,2834,Manufacturing,Pharmaceutical Preparations
+RBRK,7372,Technology,Services-Prepackaged Software
+LYB,2860,Manufacturing,Industrial Organic Chemicals
+ZBH,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+GPN,7389,Technology,"Services-Business Services, NEC"
+WDC,3572,Technology,Computer Storage Devices
+CHWY,5961,Retail,Retail-Catalog & Mail-Order Houses
+NI,4931,Utilities,Electric & Other Services Combined
+GFL,4953,Other,Refuse Systems
+RYAN,6411,Financials,"Insurance Agents, Brokers & Service"
+KGC,1040,Energy,Gold and Silver Ores
+NMR,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+ESLT,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+IHG,7011,Leisure,Hotels & Motels
+TS,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+JBL,3672,Manufacturing,Printed Circuit Boards
+PSTG,3572,Technology,Computer Storage Devices
+ON,3674,Manufacturing,Semiconductors & Related Devices
+WSO,5070,Wholesale,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies
+TWLO,7372,Technology,Services-Prepackaged Software
+USFD,5140,Wholesale,Wholesale-Groceries & Related Products
+CRBG,6311,Financials,Life Insurance
+RIVN,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+EC,1311,Energy,Crude Petroleum & Natural Gas
+PFG,6321,Financials,Accident & Health Insurance
+FDS,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+GWRE,7372,Technology,Services-Prepackaged Software
+OMVKY,,Unknown,
+GEN,7372,Technology,Services-Prepackaged Software
+GPC,5013,Wholesale,Wholesale-Motor Vehicle Supplies & New Parts
+SYM,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+KEY,6021,Financials,National Commercial Banks
+DKNG,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+DOCU,7372,Technology,Services-Prepackaged Software
+CFG,6022,Financials,State Commercial Banks
+PKG,2650,Manufacturing,Paperboard Containers & Boxes
+TLK,4813,Telecom,Telephone Communications (No Radiotelephone)
+HAL,1389,Energy,"Oil & Gas Field Services, NEC"
+TRMB,3829,Manufacturing,"Measuring & Controlling Devices, NEC"
+FMS,8090,Health Services,"Services-Misc Health & Allied Services, NEC"
+RL,2320,Manufacturing,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+CW,3590,Manufacturing,Misc Industrial & Commercial Machinery & Equipment
+NWSA,2711,Manufacturing,Newspapers: Publishing or  Publishing & Printing
+CSL,3060,Manufacturing,"Fabricated Rubber Products, NEC"
+FIX,1731,Other,Electrical Work
+SNA,3420,Manufacturing,"Cutlery, Handtools & General Hardware"
+FSLR,3674,Manufacturing,Semiconductors & Related Devices
+TPR,3100,Manufacturing,Leather & Leather Products
+TRU,7320,Technology,"Services-Consumer Credit Reporting, Collection Agencies"
+DPZ,5140,Wholesale,Wholesale-Groceries & Related Products
+BAP,6029,Financials,"Commercial Banks, NEC"
+CG,6282,Financials,Investment Advice
+TPG,6282,Financials,Investment Advice
+EBR,4911,Utilities,Electric Services
+SFM,5411,Retail,Retail-Grocery Stores
+AFRM,6141,Financials,Personal Credit Institutions
+EDPFY,4911,Utilities,Electric Services
+HRL,2011,Manufacturing,Meat Packing Plants
+KSPI,7389,Technology,"Services-Business Services, NEC"
+FFIV,3576,Technology,Computer Communications Equipment
+CASY,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+PNR,3550,Manufacturing,Special Industry Machinery (No Metalworking Machinery)
+EQH,6411,Financials,"Insurance Agents, Brokers & Service"
+MOH,6324,Financials,Hospital & Medical Service Plans
+YUMC,5812,Retail,Retail-Eating  Places
+ZG,7389,Technology,"Services-Business Services, NEC"
+ALAB,3674,Manufacturing,Semiconductors & Related Devices
+CNH,3531,Manufacturing,Construction Machinery & Equip
+DT,7372,Technology,Services-Prepackaged Software
+BF-A,2080,Manufacturing,Beverages
+COO,3851,Manufacturing,Ophthalmic Goods
+CLX,2842,Manufacturing,"Specialty Cleaning, Polishing and Sanitation Preparations"
+SUI,6798,Financials,Real Estate Investment Trusts
+JBSAY,,Unknown,
+VIV,4813,Telecom,Telephone Communications (No Radiotelephone)
+BEP,4911,Utilities,Electric Services
+FLEX,3672,Manufacturing,Printed Circuit Boards
+LNT,4931,Utilities,Electric & Other Services Combined
+BAX,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+AMH,6798,Financials,Real Estate Investment Trusts
+SOAGY,,Unknown,
+RS,5051,Wholesale,Wholesale-Metals Service Centers & of fices
+DECK,3021,Manufacturing,Rubber & Plastics Footwear
+BCH,6029,Financials,"Commercial Banks, NEC"
+BIP,4400,Other,Water Transportation
+MDB,7372,Technology,Services-Prepackaged Software
+THC,8062,Health Services,"Services-General Medical & Surgical Hospitals, NEC"
+EXPD,4731,Other,Arrangement of  Transportation of  Freight & Cargo
+NPXYY,,Unknown,
+ARCC,,Unknown,
+UDR,6798,Financials,Real Estate Investment Trusts
+J,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+MNDY,7372,Technology,Services-Prepackaged Software
+WST,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+BBY,5731,Retail,"Retail-Radio, Tv & Consumer Electronics Stores"
+YPF,2911,Manufacturing,Petroleum Refining
+BURL,5311,Retail,Retail-Department Stores
+EVRG,4931,Utilities,Electric & Other Services Combined
+FUTU,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+BJ,5331,Retail,Retail-Variety Stores
+ZBRA,3560,Manufacturing,General Industrial Machinery & Equipment
+CF,2870,Manufacturing,Agricultural Chemicals
+APTV,3714,Manufacturing,Motor Vehicle Parts & Accessories
+FNF,6361,Financials,Title Insurance
+BALL,3411,Manufacturing,Metal Cans
+SOFI,6199,Financials,Finance Services
+WES,4922,Utilities,Natural Gas Transmission
+BSY,7372,Technology,Services-Prepackaged Software
+RPM,2851,Manufacturing,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+OMC,7311,Technology,Services-Advertising Agencies
+PAYC,7372,Technology,Services-Prepackaged Software
+VDMCY,,Unknown,
+RCI,4841,Telecom,Cable & Other Pay Television Services
+ULS,8734,Health Services,Services-Testing Laboratories
+KEP,4911,Utilities,Electric Services
+EG,6331,Financials,"Fire, Marine & Casualty Insurance"
+ACM,8711,Health Services,Services-Engineering Services
+ZTO,4210,Other,Trucking & Courier Services (No Air)
+UTHR,2834,Manufacturing,Pharmaceutical Preparations
+HOLX,3844,Manufacturing,X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+UNM,6321,Financials,Accident & Health Insurance
+PNDRY,8880,Health Services,American Depositary Receipts
+DKS,5940,Retail,Retail-Miscellaneous Shopping Goods Stores
+SBS,4941,Utilities,Water Supply
+KIM,6798,Financials,Real Estate Investment Trusts
+GME,5734,Retail,Retail-Computer & Computer Software Stores
+SNAP,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+BNT,6399,Financials,"Insurance Carriers, NEC"
+GGG,3561,Manufacturing,Pumps & Pumping Equipment
+XPO,4700,Other,Transportation Services
+AVY,2670,Manufacturing,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+PFGC,5141,Wholesale,"Wholesale-Groceries, General Line"
+SGI,2510,Manufacturing,Household Furniture
+JBHT,4213,Other,Trucking (No Local)
+LBRDA,4841,Telecom,Cable & Other Pay Television Services
+WPC,6798,Financials,Real Estate Investment Trusts
+PKX,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+CLS,3672,Manufacturing,Printed Circuit Boards
+MBLY,7372,Technology,Services-Prepackaged Software
+WMG,7900,Leisure,Services-Amusement & Recreation Services
+IEX,3561,Manufacturing,Pumps & Pumping Equipment
+EMA,4911,Utilities,Electric Services
+TXT,3720,Manufacturing,Aircraft & Parts
+RKLB,3760,Manufacturing,Guided Missiles & Space Vehicles & Parts
+RGA,6311,Financials,Life Insurance
+ILMN,3826,Manufacturing,Laboratory Analytical Instruments
+JKHY,7373,Technology,Services-Computer Integrated Systems Design
+MAS,3430,Manufacturing,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures"
+SN,3630,Manufacturing,Household Appliances
+ALGN,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+REG,6798,Financials,Real Estate Investment Trusts
+TXRH,5812,Retail,Retail-Eating  Places
+TKO,7900,Leisure,Services-Amusement & Recreation Services
+MORN,6282,Financials,Investment Advice
+BAH,8742,Health Services,Services-Management Consulting Services
+GMAB,2834,Manufacturing,Pharmaceutical Preparations
+APG,7340,Technology,Services-To Dwellings & Other Buildings
+TER,3825,Manufacturing,Instruments For Meas & Testing of  Electricity & Elec Signals
+WWD,3620,Manufacturing,Electrical Industrial Apparatus
+FTI,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+CNA,6331,Financials,"Fire, Marine & Casualty Insurance"
+ACI,5411,Retail,Retail-Grocery Stores
+FNMA,6111,Financials,Federal & Federally-Sponsored Credit Agencies
+EWBC,6022,Financials,State Commercial Banks
+GLPI,6798,Financials,Real Estate Investment Trusts
+YMM,7372,Technology,Services-Prepackaged Software
+LOGI,3577,Technology,"Computer Peripheral Equipment, NEC"
+ELS,6798,Financials,Real Estate Investment Trusts
+INCY,8731,Health Services,Services-Commercial Physical & Biological Research
+SOLV,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+SNN,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+H,7011,Leisure,Hotels & Motels
+CPT,6798,Financials,Real Estate Investment Trusts
+ALLE,7381,Technology,"Services-Detective, Guard & Armored Car Services"
+UHS,8062,Health Services,"Services-General Medical & Surgical Hospitals, NEC"
+PRMB,2080,Manufacturing,Beverages
+COHR,3827,Manufacturing,Optical Instruments & Lenses
+HLI,6282,Financials,Investment Advice
+PAC,4581,Other,"Airports, Flying Fields & Airport Terminal Services"
+CART,7389,Technology,"Services-Business Services, NEC"
+MTZ,1623,Other,"Water, Sewer, Pipeline, Comm & Power Line Construction"
+CLH,4955,Other,Hazardous Waste Management
+FTAI,7350,Technology,Services-Miscellaneous Equipment Rental & Leasing
+NBIX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+RDY,2834,Manufacturing,Pharmaceutical Preparations
+AR,1311,Energy,Crude Petroleum & Natural Gas
+EHC,8060,Health Services,Services-Hospitals
+INSM,2834,Manufacturing,Pharmaceutical Preparations
+ARE,6798,Financials,Real Estate Investment Trusts
+LAMR,6798,Financials,Real Estate Investment Trusts
+X,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+JNPR,3576,Technology,Computer Communications Equipment
+BLDR,5211,Retail,Retail-Lumber & Other Building Materials Dealers
+DOC,6798,Financials,Real Estate Investment Trusts
+BXP,6798,Financials,Real Estate Investment Trusts
+RTO,8741,Health Services,Services-Management Services
+RKUNY,,Unknown,
+STN,8711,Health Services,Services-Engineering Services
+HIMS,8011,Health Services,Services-Offices & Clinics of  Doctors of  Medicine
+ITT,3561,Manufacturing,Pumps & Pumping Equipment
+CRS,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+SJM,2033,Manufacturing,"Canned, Fruits, Veg, Preserves, Jams & Jellies"
+PAA,4610,Other,Pipe Lines (No Natural Gas)
+CIEN,3661,Manufacturing,Telephone & Telegraph Apparatus
+IONQ,7373,Technology,Services-Computer Integrated Systems Design
+RGLD,6795,Financials,Mineral Royalty Traders
+RNR,6331,Financials,"Fire, Marine & Casualty Insurance"
+EXEL,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+VNOM,1311,Energy,Crude Petroleum & Natural Gas
+LTM,4512,Other,"Air Transportation, Scheduled"
+BWXT,3510,Manufacturing,Engines & Turbines
+BROS,5810,Retail,Retail-Eating & Drinking Places
+NCLTY,,Unknown,
+BSAC,6029,Financials,"Commercial Banks, NEC"
+NLY,6798,Financials,Real Estate Investment Trusts
+HNGKY,,Unknown,
+BEN,6282,Financials,Investment Advice
+MANH,7372,Technology,Services-Prepackaged Software
+RBC,3562,Manufacturing,Ball & Roller Bearings
+PPC,2015,Manufacturing,Poultry Slaughtering and Processing
+OC,3290,Manufacturing,"Abrasive, Asbestos & Misc Nonmetallic Mineral Prods"
+CCK,3411,Manufacturing,Metal Cans
+SUZ,2621,Manufacturing,Paper Mills
+MOS,2870,Manufacturing,Agricultural Chemicals
+CHRW,4731,Other,Arrangement of  Transportation of  Freight & Cargo
+DRS,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+POOL,5090,Wholesale,Wholesale-Misc Durable Goods
+ATI,3317,Manufacturing,Steel Pipe & Tubes
+AEG,6311,Financials,Life Insurance
+LINE,6798,Financials,Real Estate Investment Trusts
+TLN,4911,Utilities,Electric Services
+MMYT,4700,Other,Transportation Services
+NDSN,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+ENTG,3089,Manufacturing,"Plastics Products, NEC"
+BMRN,2834,Manufacturing,Pharmaceutical Preparations
+GTM,7372,Technology,Services-Prepackaged Software
+RDEIY,,Unknown,
+EXAS,8071,Health Services,Services-Medical Laboratories
+CIB,,Unknown,
+KNSL,6331,Financials,"Fire, Marine & Casualty Insurance"
+AKAM,7389,Technology,"Services-Business Services, NEC"
+SCI,7200,Leisure,Services-Personal Services
+AGI,1040,Energy,Gold and Silver Ores
+NVT,3550,Manufacturing,Special Industry Machinery (No Metalworking Machinery)
+OHI,6798,Financials,Real Estate Investment Trusts
+HTHT,7011,Leisure,Hotels & Motels
+CNM,5099,Wholesale,"Wholesale-Durable Goods, NEC"
+CAG,2000,Manufacturing,Food and Kindred Products
+ROKU,4841,Telecom,Cable & Other Pay Television Services
+HST,6798,Financials,Real Estate Investment Trusts
+AUR,7373,Technology,Services-Computer Integrated Systems Design
+RVTY,3826,Manufacturing,Laboratory Analytical Instruments
+PAG,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+CRDO,3674,Manufacturing,Semiconductors & Related Devices
+LECO,3540,Manufacturing,Metalworkg Machinery & Equipment
+PUGBY,,Unknown,
+PSO,2731,Manufacturing,Books: Publishing or  Publishing & Printing
+PNW,4911,Utilities,Electric Services
+PCTY,7372,Technology,Services-Prepackaged Software
+TAP,2082,Manufacturing,Malt Beverages
+SEIC,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+ALLY,6022,Financials,State Commercial Banks
+BG,2070,Manufacturing,Fats & Oils
+DTM,4922,Utilities,Natural Gas Transmission
+WTRG,4941,Utilities,Water Supply
+UHAL,7510,Other,Services-Auto Rental & Leasing (No Drivers)
+GAP,5651,Retail,Retail-Family Clothing Stores
+CRRFY,,Unknown,
+TTAN,7372,Technology,Services-Prepackaged Software
+ARMK,5812,Retail,Retail-Eating  Places
+BZLFY,5141,Wholesale,"Wholesale-Groceries, General Line"
+UUGRY,,Unknown,
+SWKS,3674,Manufacturing,Semiconductors & Related Devices
+NICE,7372,Technology,Services-Prepackaged Software
+JLL,6531,Financials,Real Estate Agents & Managers (For Others)
+CX,3241,Manufacturing,"Cement, Hydraulic"
+ATR,3089,Manufacturing,"Plastics Products, NEC"
+SNX,5045,Wholesale,Wholesale-Computers & Peripheral Equipment & Software
+LKQ,5010,Wholesale,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies
+ICLR,8731,Health Services,Services-Commercial Physical & Biological Research
+DVA,8090,Health Services,"Services-Misc Health & Allied Services, NEC"
+U,7372,Technology,Services-Prepackaged Software
+TOL,1531,Other,Operative Builders
+GGAL,6029,Financials,"Commercial Banks, NEC"
+PEN,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+SLV,6221,Financials,Commodity Contracts Brokers & Dealers
+XP,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+MGA,3714,Manufacturing,Motor Vehicle Parts & Accessories
+SWK,3420,Manufacturing,"Cutlery, Handtools & General Hardware"
+AFG,6331,Financials,"Fire, Marine & Casualty Insurance"
+BIRK,3140,Manufacturing,"Footwear, (No Rubber)"
+UWMC,6162,Financials,Mortgage Bankers & Loan Correspondents
+PR,1311,Energy,Crude Petroleum & Natural Gas
+FHN,6021,Financials,National Commercial Banks
+DOX,7371,Technology,Services-Computer Programming Services
+JEF,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+FRHC,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+PCOR,7372,Technology,Services-Prepackaged Software
+MRNA,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+CPB,2000,Manufacturing,Food and Kindred Products
+AIZ,6399,Financials,"Insurance Carriers, NEC"
+CACI,7373,Technology,Services-Computer Integrated Systems Design
+KVYO,7372,Technology,Services-Prepackaged Software
+HLNE,6282,Financials,Investment Advice
+VTRS,2834,Manufacturing,Pharmaceutical Preparations
+GL,6311,Financials,Life Insurance
+COKE,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+SAIL,7372,Technology,Services-Prepackaged Software
+EPAM,7371,Technology,Services-Computer Programming Services
+BPYPP,6500,Financials,Real Estate
+DSGX,7372,Technology,Services-Prepackaged Software
+CR,3490,Manufacturing,Miscellaneous Fabricated Metal Products
+WF,6029,Financials,"Commercial Banks, NEC"
+DSEEY,8880,Health Services,American Depositary Receipts
+QXO,5030,Wholesale,Wholesale-Lumber & Other Construction Materials
+ASR,4581,Other,"Airports, Flying Fields & Airport Terminal Services"
+SF,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+GLIBA,4841,Telecom,Cable & Other Pay Television Services
+KAIKY,8880,Health Services,American Depositary Receipts
+DOCS,7371,Technology,Services-Computer Programming Services
+WBA,5912,Retail,Retail-Drug Stores and Proprietary Stores
+ESTC,7372,Technology,Services-Prepackaged Software
+QGEN,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+ASND,2834,Manufacturing,Pharmaceutical Preparations
+CUBE,6798,Financials,Real Estate Investment Trusts
+HMY,1040,Energy,Gold and Silver Ores
+KMX,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+CAVA,5812,Retail,Retail-Eating  Places
+SARO,3724,Manufacturing,Aircraft Engines & Engine Parts
+WYNN,7011,Leisure,Hotels & Motels
+NBIS,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+OVV,1311,Energy,Crude Petroleum & Natural Gas
+JHX,3272,Manufacturing,"Concrete Products, Except Block & Brick"
+WING,5812,Retail,Retail-Eating  Places
+RRC,1311,Energy,Crude Petroleum & Natural Gas
+TTEK,8711,Health Services,Services-Engineering Services
+KT,4813,Telecom,Telephone Communications (No Radiotelephone)
+EMN,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+DAY,7372,Technology,Services-Prepackaged Software
+SKX,3140,Manufacturing,"Footwear, (No Rubber)"
+HAS,3944,Manufacturing,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)"
+ORI,6351,Financials,Surety Insurance
+TEM,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+DLAKY,,Unknown,
+AGNC,6798,Financials,Real Estate Investment Trusts
+CELH,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+MTSI,3674,Manufacturing,Semiconductors & Related Devices
+WLK,2860,Manufacturing,Industrial Organic Chemicals
+HSIC,5047,Wholesale,"Wholesale-Medical, Dental & Hospital Equipment & Supplies"
+FYBR,4813,Telecom,Telephone Communications (No Radiotelephone)
+KD,7373,Technology,Services-Computer Integrated Systems Design
+RRX,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+AOS,3630,Manufacturing,Household Appliances
+AM,4922,Utilities,Natural Gas Transmission
+NYT,2711,Manufacturing,Newspapers: Publishing or  Publishing & Printing
+IPG,7311,Technology,Services-Advertising Agencies
+EVR,6282,Financials,Investment Advice
+SSB,6022,Financials,State Commercial Banks
+SFD,2011,Manufacturing,Meat Packing Plants
+LKNCY,5810,Retail,Retail-Eating & Drinking Places
+PRI,6311,Financials,Life Insurance
+AVTR,3826,Manufacturing,Laboratory Analytical Instruments
+INGR,2040,Manufacturing,Grain Mill Products
+PAAS,1040,Energy,Gold and Silver Ores
+HII,3730,Manufacturing,Ship & Boat Building & Repairing
+ALSN,3714,Manufacturing,Motor Vehicle Parts & Accessories
+SQM,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+BTDPY,,Unknown,
+EGP,6798,Financials,Real Estate Investment Trusts
+OGE,4911,Utilities,Electric Services
+REXR,6798,Financials,Real Estate Investment Trusts
+HQY,7389,Technology,"Services-Business Services, NEC"
+CSXXY,,Unknown,
+WBS,6021,Financials,National Commercial Banks
+WPP,7311,Technology,Services-Advertising Agencies
+MGM,7011,Leisure,Hotels & Motels
+AIT,5080,Wholesale,"Wholesale-Machinery, Equipment & Supplies"
+PLNT,7997,Leisure,Services-Membership Sports & Recreation Clubs
+ERJ,3721,Manufacturing,Aircraft
+PARA,4833,Telecom,Television Broadcasting Stations
+ICL,2870,Manufacturing,Agricultural Chemicals
+WIX,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+MUSA,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+COOP,6199,Financials,Finance Services
+MLI,3350,Manufacturing,Rolling Drawing & Extruding of  Nonferrous Metals
+SOTGY,,Unknown,
+WCC,5063,Wholesale,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies "
+MEDP,8731,Health Services,Services-Commercial Physical & Biological Research
+JCYGY,8880,Health Services,American Depositary Receipts
+MASI,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+VFS,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+CBSH,6022,Financials,State Commercial Banks
+WMS,3086,Manufacturing,Plastics Foam Products
+CHE,8082,Health Services,Services-Home Health Care Services
+ENSG,8051,Health Services,Services-Skilled Nursing Care Facilities
+FN,3661,Manufacturing,Telephone & Telegraph Apparatus
+NXT,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+TIMB,4813,Telecom,Telephone Communications (No Radiotelephone)
+PNFP,6021,Financials,National Commercial Banks
+ADC,6798,Financials,Real Estate Investment Trusts
+CFR,6021,Financials,National Commercial Banks
+DCI,3564,Manufacturing,Industrial & Commercial Fans & Blowers & Air Purifing Equip
+PEGA,7374,Technology,Services-Computer Processing & Data Preparation
+HESM,1311,Energy,Crude Petroleum & Natural Gas
+FRT,6798,Financials,Real Estate Investment Trusts
+CORT,2834,Manufacturing,Pharmaceutical Preparations
+ASTS,4899,Telecom,"Communications Services, NEC"
+LAD,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+NIO,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+CAE,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+ALV,3714,Manufacturing,Motor Vehicle Parts & Accessories
+WAL,6022,Financials,State Commercial Banks
+AYI,3640,Manufacturing,Electric Lighting & Wiring Equipment
+LOAR,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+USO,6221,Financials,Commodity Contracts Brokers & Dealers
+MKTX,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+LCID,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+AVAV,3721,Manufacturing,Aircraft
+SKM,4812,Telecom,Radiotelephone Communications
+WTS,3490,Manufacturing,Miscellaneous Fabricated Metal Products
+WTFC,6022,Financials,State Commercial Banks
+BLD,1700,Other,Construction - Special Trade Contractors
+AXS,6331,Financials,"Fire, Marine & Casualty Insurance"
+GMED,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+FOUR,7389,Technology,"Services-Business Services, NEC"
+FSV,6500,Financials,Real Estate
+AAON,3585,Manufacturing,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+MIDD,3580,Manufacturing,Refrigeration & Service Industry Machinery
+UMBF,6021,Financials,National Commercial Banks
+VNO,6798,Financials,Real Estate Investment Trusts
+NCLH,4400,Other,Water Transportation
+EDU,8200,Health Services,Services-Educational Services
+DBX,7372,Technology,Services-Prepackaged Software
+CVLT,7372,Technology,Services-Prepackaged Software
+ONB,6021,Financials,National Commercial Banks
+NNN,6798,Financials,Real Estate Investment Trusts
+FND,5211,Retail,Retail-Lumber & Other Building Materials Dealers
+LNW,7373,Technology,Services-Computer Integrated Systems Design
+G,8742,Health Services,Services-Management Consulting Services
+BRBR,2000,Manufacturing,Food and Kindred Products
+BRX,6798,Financials,Real Estate Investment Trusts
+CFLT,7372,Technology,Services-Prepackaged Software
+BILI,7374,Technology,Services-Computer Processing & Data Preparation
+AGCO,3523,Manufacturing,Farm Machinery & Equipment
+ROIV,2834,Manufacturing,Pharmaceutical Preparations
+UGI,4932,Utilities,Gas & Other Services Combined
+OKLO,4911,Utilities,Electric Services
+GTLB,7372,Technology,Services-Prepackaged Software
+SIRI,4832,Telecom,Radio Broadcasting Stations
+BZ,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+AAL,4512,Other,"Air Transportation, Scheduled"
+SUN,2911,Manufacturing,Petroleum Refining
+TTC,3524,Manufacturing,Lawn & Garden Tractors & Home Lawn & Gardens Equip
+EXLS,7389,Technology,"Services-Business Services, NEC"
+ESAB,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+CMA,6021,Financials,National Commercial Banks
+HRB,7200,Leisure,Services-Personal Services
+APPF,7372,Technology,Services-Prepackaged Software
+GIL,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+TECH,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+LW,2030,Manufacturing,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+MTCH,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+OBDC,,Unknown,
+BFAM,8351,Health Services,Services-Child Day Care Services
+MYTHY,,Unknown,
+CWST,4953,Other,Refuse Systems
+NFG,4924,Utilities,Natural Gas Distribution
+OTEX,7373,Technology,Services-Computer Integrated Systems Design
+GNRC,3621,Manufacturing,Motors & Generators
+GTLS,3443,Manufacturing,Fabricated Plate Work (Boiler Shops)
+IDKOY,,Unknown,
+EAT,5812,Retail,Retail-Eating  Places
+BWA,3714,Manufacturing,Motor Vehicle Parts & Accessories
+STEP,6282,Financials,Investment Advice
+BXSL,,Unknown,
+VIPS,5961,Retail,Retail-Catalog & Mail-Order Houses
+TFII,4210,Other,Trucking & Courier Services (No Air)
+INFA,7372,Technology,Services-Prepackaged Software
+AA,3334,Manufacturing,Primary Production of  Aluminum
+BMI,3824,Manufacturing,Totalizing Fluid Meters & Counting Devices
+DLB,6794,Financials,Patent Owners & Lessors
+SAIA,4213,Other,Trucking (No Local)
+LEVI,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+GLXY,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+QRVO,3674,Manufacturing,Semiconductors & Related Devices
+KNX,4213,Other,Trucking (No Local)
+BPOP,6022,Financials,State Commercial Banks
+SPXC,3540,Manufacturing,Metalworkg Machinery & Equipment
+SRAD,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+SLM,6141,Financials,Personal Credit Institutions
+FLR,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+PSN,7373,Technology,Services-Computer Integrated Systems Design
+OLLI,5331,Retail,Retail-Variety Stores
+RVMD,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+JOBY,3721,Manufacturing,Aircraft
+CRK,1311,Energy,Crude Petroleum & Natural Gas
+PDI,,Unknown,
+ZION,6021,Financials,National Commercial Banks
+OS,7372,Technology,Services-Prepackaged Software
+ADT,7381,Technology,"Services-Detective, Guard & Armored Car Services"
+AZEK,3089,Manufacturing,"Plastics Products, NEC"
+RLI,6331,Financials,"Fire, Marine & Casualty Insurance"
+PATH,7372,Technology,Services-Prepackaged Software
+SHMXY,,Unknown,
+STWD,6798,Financials,Real Estate Investment Trusts
+AN,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+ALB,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+OLED,3670,Manufacturing,Electronic Components & Accessories
+AES,4991,Other,Cogeneration Services & Small Power Producers
+AXTA,2851,Manufacturing,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+CHDN,7948,Leisure,"Services-Racing, Including Track Operation"
+RGEN,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+DINO,4610,Other,Pipe Lines (No Natural Gas)
+LYFT,7389,Technology,"Services-Business Services, NEC"
+GRFS,2834,Manufacturing,Pharmaceutical Preparations
+LOTMY,,Unknown,
+EXP,3241,Manufacturing,"Cement, Hydraulic"
+AWI,3089,Manufacturing,"Plastics Products, NEC"
+STAG,6798,Financials,Real Estate Investment Trusts
+GPK,2650,Manufacturing,Paperboard Containers & Boxes
+CRL,8731,Health Services,Services-Commercial Physical & Biological Research
+HALO,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+KBR,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+ZK,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+FR,6798,Financials,Real Estate Investment Trusts
+URBN,5651,Retail,Retail-Family Clothing Stores
+PB,6022,Financials,State Commercial Banks
+SNV,6021,Financials,National Commercial Banks
+WAY,7373,Technology,Services-Computer Integrated Systems Design
+JAZZ,2834,Manufacturing,Pharmaceutical Preparations
+FLS,3561,Manufacturing,Pumps & Pumping Equipment
+LRN,8200,Health Services,Services-Educational Services
+PONY,7373,Technology,Services-Computer Integrated Systems Design
+WH,7011,Leisure,Hotels & Motels
+SVMB,7372,Technology,Services-Prepackaged Software
+S,7372,Technology,Services-Prepackaged Software
+ELAN,2834,Manufacturing,Pharmaceutical Preparations
+DY,1623,Other,"Water, Sewer, Pipeline, Comm & Power Line Construction"
+IVZ,6282,Financials,Investment Advice
+AL,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+OSK,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+BBWI,5990,Retail,"Retail-Retail Stores, NEC"
+LSCC,3674,Manufacturing,Semiconductors & Related Devices
+SSD,3420,Manufacturing,"Cutlery, Handtools & General Hardware"
+EPRT,6798,Financials,Real Estate Investment Trusts
+DDS,5311,Retail,Retail-Department Stores
+VOYA,6311,Financials,Life Insurance
+MSA,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+STVN,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+CMS-PB,4931,Utilities,Electric & Other Services Combined
+VIRT,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+VMI,3440,Manufacturing,Fabricated Structural Metal Products
+TAL,8200,Health Services,Services-Educational Services
+MHK,2273,Manufacturing,Carpets & Rugs
+RGC,2833,Manufacturing,Medicinal Chemicals & Botanical Products
+UELMO,4911,Utilities,Electric Services
+VERX,7372,Technology,Services-Prepackaged Software
+BULL,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+FIVE,5331,Retail,Retail-Variety Stores
+TGE,2721,Manufacturing,Periodicals: Publishing or  Publishing & Printing
+MTG,6351,Financials,Surety Insurance
+CWAN,7372,Technology,Services-Prepackaged Software
+BIO,3826,Manufacturing,Laboratory Analytical Instruments
+LPX,2400,Manufacturing,Lumber & Wood Products (No Furniture)
+VRNA,2834,Manufacturing,Pharmaceutical Preparations
+KEX,4400,Other,Water Transportation
+BPMC,2834,Manufacturing,Pharmaceutical Preparations
+ALK,4512,Other,"Air Transportation, Scheduled"
+APA,1311,Energy,Crude Petroleum & Natural Gas
+IDA,4911,Utilities,Electric Services
+ELP,4911,Utilities,Electric Services
+OMF,6141,Financials,Personal Credit Institutions
+R,7510,Other,Services-Auto Rental & Leasing (No Drivers)
+LTH,7997,Leisure,Services-Membership Sports & Recreation Clubs
+CIG,4911,Utilities,Electric Services
+ARW,5065,Wholesale,"Wholesale-Electronic Parts & Equipment, NEC"
+THG,6331,Financials,"Fire, Marine & Casualty Insurance"
+BBIO,2834,Manufacturing,Pharmaceutical Preparations
+CIGI,6500,Financials,Real Estate
+MAT,3942,Manufacturing,Dolls & Stuffed Toys
+MTN,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+BYD,7011,Leisure,Hotels & Motels
+ZWS,3560,Manufacturing,General Industrial Machinery & Equipment
+CWEN,4911,Utilities,Electric Services
+JBTM,3550,Manufacturing,Special Industry Machinery (No Metalworking Machinery)
+RHP,6798,Financials,Real Estate Investment Trusts
+YKLTY,,Unknown,
+BOKF,6021,Financials,National Commercial Banks
+POST,2040,Manufacturing,Grain Mill Products
+CHH,7011,Leisure,Hotels & Motels
+TREX,2400,Manufacturing,Lumber & Wood Products (No Furniture)
+CROX,3021,Manufacturing,Rubber & Plastics Footwear
+ACHR,3721,Manufacturing,Aircraft
+TIGO,4812,Telecom,Radiotelephone Communications
+PJT,6282,Financials,Investment Advice
+FSK,,Unknown,
+NEU,2860,Manufacturing,Industrial Organic Chemicals
+FBIN,2430,Manufacturing,"Millwood, Veneer, Plywood, & Structural Wood Members"
+BMA,6029,Financials,"Commercial Banks, NEC"
+MDGL,2834,Manufacturing,Pharmaceutical Preparations
+BRFS,2011,Manufacturing,Meat Packing Plants
+RITM,6798,Financials,Real Estate Investment Trusts
+NVMI,3827,Manufacturing,Optical Instruments & Lenses
+UFPI,2421,Manufacturing,"Sawmills & Planting Mills, General"
+ROAD,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+CE,2820,Manufacturing,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)"
+ESNT,6351,Financials,Surety Insurance
+JXN,6311,Financials,Life Insurance
+RMBS,3674,Manufacturing,Semiconductors & Related Devices
+SLGN,3411,Manufacturing,Metal Cans
+JHG,6282,Financials,Investment Advice
+PSLV,6221,Financials,Commodity Contracts Brokers & Dealers
+WFG,2421,Manufacturing,"Sawmills & Planting Mills, General"
+LB,6792,Financials,Oil Royalty Traders
+TRNO,6500,Financials,Real Estate
+QFIN,6199,Financials,Finance Services
+MKSI,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+KRMN,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+MOG-A,3590,Manufacturing,Misc Industrial & Commercial Machinery & Equipment
+CZR,7011,Leisure,Hotels & Motels
+CCCS,7372,Technology,Services-Prepackaged Software
+SATS,4899,Telecom,"Communications Services, NEC"
+FSS,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+KTOS,3760,Manufacturing,Guided Missiles & Space Vehicles & Parts
+CACC,6141,Financials,Personal Credit Institutions
+STRL,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+CRVL,6411,Financials,"Insurance Agents, Brokers & Service"
+LNC,6311,Financials,Life Insurance
+TLX,2834,Manufacturing,Pharmaceutical Preparations
+CEF,6221,Financials,Commodity Contracts Brokers & Dealers
+TMHC,1531,Other,Operative Builders
+HOMB,6022,Financials,State Commercial Banks
+BRKR,3826,Manufacturing,Laboratory Analytical Instruments
+TX,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+FCFS,5900,Retail,Retail-Miscellaneous Retail
+SNDK,3572,Technology,Computer Storage Devices
+CHA,5810,Retail,Retail-Eating & Drinking Places
+CADE,,Unknown,
+FAF,6361,Financials,Title Insurance
+MMSI,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+FCN,8742,Health Services,Services-Management Consulting Services
+TGTX,2834,Manufacturing,Pharmaceutical Preparations
+LOPE,8200,Health Services,Services-Educational Services
+AHR,6798,Financials,Real Estate Investment Trusts
+GTES,3560,Manufacturing,General Industrial Machinery & Equipment
+IDCC,6794,Financials,Patent Owners & Lessors
+GPI,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+CTRE,6798,Financials,Real Estate Investment Trusts
+MTDR,1311,Energy,Crude Petroleum & Natural Gas
+QTWO,7372,Technology,Services-Prepackaged Software
+SAIC,7373,Technology,Services-Computer Integrated Systems Design
+SPSC,7372,Technology,Services-Prepackaged Software
+KNF,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+BCPC,2800,Manufacturing,Chemicals & Allied Products
+SOBO,4610,Other,Pipe Lines (No Natural Gas)
+GKOS,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+W,5961,Retail,Retail-Catalog & Mail-Order Houses
+LITE,3669,Manufacturing,"Communications Equipment, NEC"
+VIST,1311,Energy,Crude Petroleum & Natural Gas
+MNSO,5331,Retail,Retail-Variety Stores
+SHAK,5810,Retail,Retail-Eating & Drinking Places
+GLBE,7372,Technology,Services-Prepackaged Software
+CDE,1040,Energy,Gold and Silver Ores
+TKC,4813,Telecom,Telephone Communications (No Radiotelephone)
+ETSY,7389,Technology,"Services-Business Services, NEC"
+TFX,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+CMC,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+ETOR,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+FLMNY,,Unknown,
+ACT,6411,Financials,"Insurance Agents, Brokers & Service"
+BEPC,4911,Utilities,Electric Services
+BOX,7372,Technology,Services-Prepackaged Software
+GGB,3310,Manufacturing,"Steel Works, Blast Furnaces & Rolling & Finishing Mills"
+USM,4812,Telecom,Radiotelephone Communications
+VNT,3824,Manufacturing,Totalizing Fluid Meters & Counting Devices
+SWX,4923,Utilities,Natural Gas Transmisison & Distribution
+VRNS,7372,Technology,Services-Prepackaged Software
+MARA,6199,Financials,Finance Services
+CRUS,3674,Manufacturing,Semiconductors & Related Devices
+TXNM,4911,Utilities,Electric Services
+SITE,5040,Wholesale,Wholesale-Professional & Commercial Equipment & Supplies
+SIGI,6331,Financials,"Fire, Marine & Casualty Insurance"
+CHRD,1311,Energy,Crude Petroleum & Natural Gas
+FMCC,6111,Financials,Federal & Federally-Sponsored Credit Agencies
+ESI,2890,Manufacturing,Miscellaneous Chemical Products
+IONS,2834,Manufacturing,Pharmaceutical Preparations
+OPCH,8082,Health Services,Services-Home Health Care Services
+GATX,4700,Other,Transportation Services
+LEGN,2834,Manufacturing,Pharmaceutical Preparations
+NXST,4833,Telecom,Television Broadcasting Stations
+ELF,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+ITRI,3825,Manufacturing,Instruments For Meas & Testing of  Electricity & Elec Signals
+UBSI,6022,Financials,State Commercial Banks
+NUVL,2834,Manufacturing,Pharmaceutical Preparations
+CSWI,2891,Manufacturing,Adhesives & Sealants
+LNTH,2835,Manufacturing,In Vitro & In Vivo Diagnostic Substances
+VFC,2320,Manufacturing,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+LFUS,3613,Manufacturing,Switchgear & Switchboard Apparatus
+QBTS,7374,Technology,Services-Computer Processing & Data Preparation
+ENPH,3674,Manufacturing,Semiconductors & Related Devices
+CGNX,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+RRR,7011,Leisure,Hotels & Motels
+HR,6798,Financials,Real Estate Investment Trusts
+AXSM,2834,Manufacturing,Pharmaceutical Preparations
+MAIN,,Unknown,
+ENIC,4911,Utilities,Electric Services
+OZK,,Unknown,
+AMTM,7389,Technology,"Services-Business Services, NEC"
+FNB,6021,Financials,National Commercial Banks
+WSC,7350,Technology,Services-Miscellaneous Equipment Rental & Leasing
+COLB,6022,Financials,State Commercial Banks
+IESC,1731,Other,Electrical Work
+FFIN,6022,Financials,State Commercial Banks
+ESGR,6331,Financials,"Fire, Marine & Casualty Insurance"
+PFSI,6162,Financials,Mortgage Bankers & Loan Correspondents
+DAR,2070,Manufacturing,Fats & Oils
+AMG,6282,Financials,Investment Advice
+QLYS,7372,Technology,Services-Prepackaged Software
+NSA,6798,Financials,Real Estate Investment Trusts
+GDS,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+PHI,4813,Telecom,Telephone Communications (No Radiotelephone)
+ALKS,2834,Manufacturing,Pharmaceutical Preparations
+VLY,6021,Financials,National Commercial Banks
+DJT,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+SHTPY,,Unknown,
+BOOT,5661,Retail,Retail-Shoe Stores
+FMC,2800,Manufacturing,Chemicals & Allied Products
+FROG,7372,Technology,Services-Prepackaged Software
+KRG,6798,Financials,Real Estate Investment Trusts
+TKR,3562,Manufacturing,Ball & Roller Bearings
+ACIW,7372,Technology,Services-Prepackaged Software
+FLG,6036,Financials,"Savings Institutions, Not Federally Chartered"
+ALGM,3674,Manufacturing,Semiconductors & Related Devices
+GNTX,3714,Manufacturing,Motor Vehicle Parts & Accessories
+LEA,3714,Manufacturing,Motor Vehicle Parts & Accessories
+LSTR,4213,Other,Trucking (No Local)
+PECO,6798,Financials,Real Estate Investment Trusts
+LIF,7374,Technology,Services-Computer Processing & Data Preparation
+SEE,2820,Manufacturing,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)"
+TGS,4922,Utilities,Natural Gas Transmission
+ATGE,8200,Health Services,Services-Educational Services
+COLD,6798,Financials,Real Estate Investment Trusts
+OR,1040,Energy,Gold and Silver Ores
+MOD,3714,Manufacturing,Motor Vehicle Parts & Accessories
+SITM,3674,Manufacturing,Semiconductors & Related Devices
+CHX,3530,Manufacturing,"Construction, Mining & Materials Handling Machinery & Equip"
+HWC,6022,Financials,State Commercial Banks
+GRND,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+GXO,4700,Other,Transportation Services
+ADMA,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+SMR,3443,Manufacturing,Fabricated Plate Work (Boiler Shops)
+RHI,7363,Technology,Services-Help Supply Services
+GH,8071,Health Services,Services-Medical Laboratories
+ESE,3669,Manufacturing,"Communications Equipment, NEC"
+GBCI,6022,Financials,State Commercial Banks
+BIPC,4923,Utilities,Natural Gas Transmisison & Distribution
+PAY,7389,Technology,"Services-Business Services, NEC"
+CUZ,6798,Financials,Real Estate Investment Trusts
+TSEM,3674,Manufacturing,Semiconductors & Related Devices
+WEX,7389,Technology,"Services-Business Services, NEC"
+INGM,5045,Wholesale,Wholesale-Computers & Peripheral Equipment & Software
+REYN,2673,Manufacturing,"Plastics, Foil & Coated Paper Bags"
+EEFT,6099,Financials,"Functions Related To Depository Banking, NEC"
+OMAB,4581,Other,"Airports, Flying Fields & Airport Terminal Services"
+ROYMY,,Unknown,
+ONTO,3829,Manufacturing,"Measuring & Controlling Devices, NEC"
+AMKR,3674,Manufacturing,Semiconductors & Related Devices
+MSM,5084,Wholesale,Wholesale-Industrial Machinery & Equipment
+WTM,6331,Financials,"Fire, Marine & Casualty Insurance"
+NEXHY,,Unknown,
+BILL,7372,Technology,Services-Prepackaged Software
+OGS,4924,Utilities,Natural Gas Distribution
+NOV,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+POR,4911,Utilities,Electric Services
+RDN,6351,Financials,Surety Insurance
+PAM,4911,Utilities,Electric Services
+MTH,1531,Other,Operative Builders
+MRP,6500,Financials,Real Estate
+IEP,2911,Manufacturing,Petroleum Refining
+BTG,1040,Energy,Gold and Silver Ores
+NJR,4924,Utilities,Natural Gas Distribution
+CNX,1311,Energy,Crude Petroleum & Natural Gas
+SANM,3672,Manufacturing,Printed Circuit Boards
+BGC,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+CALM,0200,Other,Agricultural Prod-Livestock & Animal Specialties
+LANC,2030,Manufacturing,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+BBAR,6029,Financials,"Commercial Banks, NEC"
+SON,2650,Manufacturing,Paperboard Containers & Boxes
+CPA,4512,Other,"Air Transportation, Scheduled"
+MSGS,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+BE,3620,Manufacturing,Electrical Industrial Apparatus
+ABG,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+MIR,3829,Manufacturing,"Measuring & Controlling Devices, NEC"
+AROC,4922,Utilities,Natural Gas Transmission
+IRTC,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+UPST,6199,Financials,Finance Services
+INTA,7372,Technology,Services-Prepackaged Software
+RELY,7389,Technology,"Services-Business Services, NEC"
+AB,6282,Financials,Investment Advice
+NOVT,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+TFPM,6795,Financials,Mineral Royalty Traders
+FRSH,7372,Technology,Services-Prepackaged Software
+ORA,4911,Utilities,Electric Services
+AEIS,3679,Manufacturing,"Electronic Components, NEC"
+WHR,3630,Manufacturing,Household Appliances
+SLG,6798,Financials,Real Estate Investment Trusts
+SPR,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+ATAT,7011,Leisure,Hotels & Motels
+VVV,2990,Manufacturing,Miscellaneous Products of  Petroleum & Coal
+SGHC,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+PLMR,6331,Financials,"Fire, Marine & Casualty Insurance"
+IRT,6798,Financials,Real Estate Investment Trusts
+TMDX,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+GLNG,4400,Other,Water Transportation
+GLOB,7374,Technology,Services-Computer Processing & Data Preparation
+SR,4924,Utilities,Natural Gas Distribution
+SOUN,7372,Technology,Services-Prepackaged Software
+SBSW,1040,Energy,Gold and Silver Ores
+THO,3716,Manufacturing,Motor Homes
+IBP,1520,Other,General Bldg Contractors - Residential Bldgs
+CAR,7510,Other,Services-Auto Rental & Leasing (No Drivers)
+EBOSY,,Unknown,
+ASAN,7372,Technology,Services-Prepackaged Software
+ERELY,,Unknown,
+BDC,3357,Manufacturing,Drawing & Insulating of  Nonferrous Wire
+NSIT,5961,Retail,Retail-Catalog & Mail-Order Houses
+HMKIY,,Unknown,
+AUB,6022,Financials,State Commercial Banks
+MC,6282,Financials,Investment Advice
+ABCB,6022,Financials,State Commercial Banks
+FG,6311,Financials,Life Insurance
+NNI,6141,Financials,Personal Credit Institutions
+AVT,5065,Wholesale,"Wholesale-Electronic Parts & Equipment, NEC"
+SNEX,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+SIM,3312,Manufacturing,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+IPAR,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+MGY,1311,Energy,Crude Petroleum & Natural Gas
+VCTR,6282,Financials,Investment Advice
+ACA,3440,Manufacturing,Fabricated Structural Metal Products
+ANF,5651,Retail,Retail-Family Clothing Stores
+ADOOY,8880,Health Services,American Depositary Receipts
+LAZ,6282,Financials,Investment Advice
+PBH,2834,Manufacturing,Pharmaceutical Preparations
+COTY,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+BKH,4911,Utilities,Electric Services
+ITGR,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+AQN,4911,Utilities,Electric Services
+HXL,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+PIPR,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+AGO,6351,Financials,Surety Insurance
+PAGP,4610,Other,Pipe Lines (No Natural Gas)
+BLCO,3851,Manufacturing,Ophthalmic Goods
+BANF,6021,Financials,National Commercial Banks
+PVH,2320,Manufacturing,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+SBRA,6798,Financials,Real Estate Investment Trusts
+EGO,1040,Energy,Gold and Silver Ores
+GSHD,6411,Financials,"Insurance Agents, Brokers & Service"
+EPR,6798,Financials,Real Estate Investment Trusts
+MAC,6798,Financials,Real Estate Investment Trusts
+RDNT,8071,Health Services,Services-Medical Laboratories
+INSP,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+RGTI,7371,Technology,Services-Computer Programming Services
+FIZZ,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+SKYW,4512,Other,"Air Transportation, Scheduled"
+CLBT,7372,Technology,Services-Prepackaged Software
+MMS,7389,Technology,"Services-Business Services, NEC"
+SNDR,4213,Other,Trucking (No Local)
+SFBS,6022,Financials,State Commercial Banks
+PCVX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+GHC,8200,Health Services,Services-Educational Services
+TGLS,3211,Manufacturing,Flat Glass
+SLAB,3674,Manufacturing,Semiconductors & Related Devices
+HHH,6798,Financials,Real Estate Investment Trusts
+GBDC,,Unknown,
+LUMN,4813,Telecom,Telephone Communications (No Radiotelephone)
+CBZ,7389,Technology,"Services-Business Services, NEC"
+ODD,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+IFS,6029,Financials,"Commercial Banks, NEC"
+BTSG,8082,Health Services,Services-Home Health Care Services
+SLFPY,,Unknown,
+CBT,2890,Manufacturing,Miscellaneous Chemical Products
+FTDR,7340,Technology,Services-To Dwellings & Other Buildings
+KMPR,6331,Financials,"Fire, Marine & Casualty Insurance"
+DNB,7320,Technology,"Services-Consumer Credit Reporting, Collection Agencies"
+SXT,2860,Manufacturing,Industrial Organic Chemicals
+GOLF,3949,Manufacturing,"Sporting & Athletic Goods, NEC"
+AX,6035,Financials,"Savings Institution, Federally Chartered"
+TDS,4813,Telecom,Telephone Communications (No Radiotelephone)
+CNS,6282,Financials,Investment Advice
+TNET,7389,Technology,"Services-Business Services, NEC"
+NE,1381,Energy,Drilling Oil & Gas Wells
+TENB,7372,Technology,Services-Prepackaged Software
+IAG,1040,Energy,Gold and Silver Ores
+FRO,4412,Other,Deep Sea Foreign Transportation of  Freight
+GVA,1600,Other,Heavy Construction Other Than Bldg Const - Contractors
+FELE,3621,Manufacturing,Motors & Generators
+IBOC,6022,Financials,State Commercial Banks
+FRPT,2040,Manufacturing,Grain Mill Products
+PRIM,1623,Other,"Water, Sewer, Pipeline, Comm & Power Line Construction"
+DORM,3714,Manufacturing,Motor Vehicle Parts & Accessories
+KRC,6798,Financials,Real Estate Investment Trusts
+RUSHA,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+ST,3823,Manufacturing,"Industrial Instruments For Measurement, Display, and Control"
+VRRM,4700,Other,Transportation Services
+ASB,6022,Financials,State Commercial Banks
+SLNO,2834,Manufacturing,Pharmaceutical Preparations
+KTB,2320,Manufacturing,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+EXPO,8742,Health Services,Services-Management Consulting Services
+MWA,3490,Manufacturing,Miscellaneous Fabricated Metal Products
+CNK,7830,Other,Services-Motion Picture Theaters
+RYTM,2834,Manufacturing,Pharmaceutical Preparations
+CRC,1311,Energy,Crude Petroleum & Natural Gas
+NPO,3050,Manufacturing,"Gaskets, Packg & Sealg Devices & Rubber & Plastics Hose"
+BVN,1000,Energy,Metal Mining
+BRZE,7372,Technology,Services-Prepackaged Software
+AVPT,7372,Technology,Services-Prepackaged Software
+SKY,2451,Manufacturing,Mobile Homes
+PTCT,2834,Manufacturing,Pharmaceutical Preparations
+VEON,4812,Telecom,Radiotelephone Communications
+ALE,4931,Utilities,Electric & Other Services Combined
+GEO,1520,Other,General Bldg Contractors - Residential Bldgs
+CNO,6321,Financials,Accident & Health Insurance
+CNR,1220,Energy,Silver Ores
+MRRTY,,Unknown,
+SNRE,,Unknown,
+TFSL,6035,Financials,"Savings Institution, Federally Chartered"
+SEZL,7389,Technology,"Services-Business Services, NEC"
+KAI,3550,Manufacturing,Special Industry Machinery (No Metalworking Machinery)
+AKO-A,2086,Manufacturing,Bottled & Canned Soft Drinks & Carbonated Waters
+PRGO,2834,Manufacturing,Pharmaceutical Preparations
+WK,7372,Technology,Services-Prepackaged Software
+NWSGY,,Unknown,
+NXE,1090,Energy,Miscellaneous Metal Ores
+KBH,1531,Other,Operative Builders
+ACAD,2834,Manufacturing,Pharmaceutical Preparations
+RNA,2834,Manufacturing,Pharmaceutical Preparations
+RYN,6798,Financials,Real Estate Investment Trusts
+HRI,7350,Technology,Services-Miscellaneous Equipment Rental & Leasing
+CNXC,7389,Technology,"Services-Business Services, NEC"
+SRPT,2834,Manufacturing,Pharmaceutical Preparations
+CYTK,2834,Manufacturing,Pharmaceutical Preparations
+STNE,7374,Technology,Services-Computer Processing & Data Preparation
+MATX,4400,Other,Water Transportation
+OSIS,3674,Manufacturing,Semiconductors & Related Devices
+OSCR,6324,Financials,Hospital & Medical Service Plans
+AKRO,2834,Manufacturing,Pharmaceutical Preparations
+FLO,2000,Manufacturing,Food and Kindred Products
+KRYS,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+HBM,1000,Energy,Metal Mining
+DNP,,Unknown,
+COLM,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+PLXS,3672,Manufacturing,Printed Circuit Boards
+BCO,4731,Other,Arrangement of  Transportation of  Freight & Cargo
+SWTX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+KFY,7361,Technology,Services-Employment Agencies
+UCB,6022,Financials,State Commercial Banks
+FUN,7900,Leisure,Services-Amusement & Recreation Services
+UNF,7200,Leisure,Services-Personal Services
+MRUS,2834,Manufacturing,Pharmaceutical Preparations
+HGV,7000,Leisure,"Hotels, Rooming Houses, Camps & Other Lodging Places"
+CVCO,2451,Manufacturing,Mobile Homes
+HEES,7350,Technology,Services-Miscellaneous Equipment Rental & Leasing
+GPOR,1311,Energy,Crude Petroleum & Natural Gas
+RH,5712,Retail,Retail-Furniture Stores
+NGD,1000,Energy,Metal Mining
+SMG,2870,Manufacturing,Agricultural Chemicals
+SHC,8090,Health Services,"Services-Misc Health & Allied Services, NEC"
+SMPL,2000,Manufacturing,Food and Kindred Products
+BL,7372,Technology,Services-Prepackaged Software
+MDU,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+BHF,6311,Financials,Life Insurance
+NHI,6798,Financials,Real Estate Investment Trusts
+ACLX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+ALVO,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+MCY,6331,Financials,"Fire, Marine & Casualty Insurance"
+RNST,6022,Financials,State Commercial Banks
+CAAP,4581,Other,"Airports, Flying Fields & Airport Terminal Services"
+TBBB,5411,Retail,Retail-Grocery Stores
+M,5311,Retail,Retail-Department Stores
+ORLA,1040,Energy,Gold and Silver Ores
+AMRX,2834,Manufacturing,Pharmaceutical Preparations
+AVNT,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+LBTYA,4841,Telecom,Cable & Other Pay Television Services
+ARLP,1221,Energy,Bituminous Coal & Lignite Surface Mining
+PI,3679,Manufacturing,"Electronic Components, NEC"
+NWE,4931,Utilities,Electric & Other Services Combined
+FHI,6282,Financials,Investment Advice
+SKT,6798,Financials,Real Estate Investment Trusts
+BC,3510,Manufacturing,Engines & Turbines
+AVAL,6029,Financials,"Commercial Banks, NEC"
+ZLAB,2834,Manufacturing,Pharmaceutical Preparations
+EBCRY,,Unknown,
+TCBI,6022,Financials,State Commercial Banks
+HL,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+LAUR,8200,Health Services,Services-Educational Services
+WFRD,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+GT,3011,Manufacturing,Tires & Inner Tubes
+BCC,5030,Wholesale,Wholesale-Lumber & Other Construction Materials
+BRC,3990,Manufacturing,Miscellaneous Manufacturing Industries
+FBP,6022,Financials,State Commercial Banks
+XRAY,3843,Manufacturing,Dental Equipment & Supplies
+MRX,6200,Financials,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+EE,4924,Utilities,Natural Gas Distribution
+ENS,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+CORZ,6199,Financials,Finance Services
+PSMT,5331,Retail,Retail-Variety Stores
+MGEE,4900,Utilities,"Electric, Gas & Sanitary Services"
+WDFC,2890,Manufacturing,Miscellaneous Chemical Products
+ABM,7340,Technology,Services-To Dwellings & Other Buildings
+YOU,7372,Technology,Services-Prepackaged Software
+CRSP,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+BXMT,6798,Financials,Real Estate Investment Trusts
+PRCT,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+RARE,2834,Manufacturing,Pharmaceutical Preparations
+HIW,6798,Financials,Real Estate Investment Trusts
+HAE,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+NEA,,Unknown,
+HNGE,7374,Technology,Services-Computer Processing & Data Preparation
+TNL,7011,Leisure,Hotels & Motels
+SMTC,3674,Manufacturing,Semiconductors & Related Devices
+HGTY,6411,Financials,"Insurance Agents, Brokers & Service"
+GFF,3442,Manufacturing,"Metal Doors, Sash, Frames, Moldings & Trim"
+DLO,7389,Technology,"Services-Business Services, NEC"
+OTTR,4911,Utilities,Electric Services
+MP,1000,Energy,Metal Mining
+RUM,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+CARG,7374,Technology,Services-Computer Processing & Data Preparation
+UGP,4924,Utilities,Natural Gas Distribution
+ICUI,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+INTR,6029,Financials,"Commercial Banks, NEC"
+KC,7372,Technology,Services-Prepackaged Software
+ZETA,7372,Technology,Services-Prepackaged Software
+CDP,6798,Financials,Real Estate Investment Trusts
+FULT,6021,Financials,National Commercial Banks
+AHL,6331,Financials,"Fire, Marine & Casualty Insurance"
+IGT,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+AAP,5531,Retail,Retail-Auto & Home Supply Stores
+AI,7372,Technology,Services-Prepackaged Software
+TEO,4813,Telecom,Telephone Communications (No Radiotelephone)
+LPL,3679,Manufacturing,"Electronic Components, NEC"
+KGS,4922,Utilities,Natural Gas Transmission
+HPHTY,,Unknown,
+NVST,3843,Manufacturing,Dental Equipment & Supplies
+HTGC,,Unknown,
+NCNO,7372,Technology,Services-Prepackaged Software
+BNL,6798,Financials,Real Estate Investment Trusts
+AG,1040,Energy,Gold and Silver Ores
+WU,7389,Technology,"Services-Business Services, NEC"
+REZI,5072,Wholesale,Wholesale-Hardware
+HASI,6799,Financials,"Investors, NEC"
+AMED,8082,Health Services,Services-Home Health Care Services
+CXT,3490,Manufacturing,Miscellaneous Fabricated Metal Products
+VKTX,2834,Manufacturing,Pharmaceutical Preparations
+AVA,4931,Utilities,Electric & Other Services Combined
+CALX,4899,Telecom,"Communications Services, NEC"
+PCH,6798,Financials,Real Estate Investment Trusts
+MUR,1311,Energy,Crude Petroleum & Natural Gas
+EQX,1040,Energy,Gold and Silver Ores
+CATY,6022,Financials,State Commercial Banks
+WRD,7373,Technology,Services-Computer Integrated Systems Design
+NMIH,6351,Financials,Surety Insurance
+TEX,3537,Manufacturing,"Industrial Trucks, Tractors, Trailors & Stackers"
+ACVA,7389,Technology,"Services-Business Services, NEC"
+USAC,4922,Utilities,Natural Gas Transmission
+RIOT,6199,Financials,Finance Services
+TTMI,3672,Manufacturing,Printed Circuit Boards
+COMP,6531,Financials,Real Estate Agents & Managers (For Others)
+WSFS,6021,Financials,National Commercial Banks
+GRP-UN,6798,Financials,Real Estate Investment Trusts
+ATMU,3714,Manufacturing,Motor Vehicle Parts & Accessories
+FUL,2891,Manufacturing,Adhesives & Sealants
+CAMT,3827,Manufacturing,Optical Instruments & Lenses
+ALIT,7389,Technology,"Services-Business Services, NEC"
+ECG,1531,Other,Operative Builders
+HAYW,3580,Manufacturing,Refrigeration & Service Industry Machinery
+BLKB,7372,Technology,Services-Prepackaged Software
+ALKT,7372,Technology,Services-Prepackaged Software
+UTG,,Unknown,
+CPRX,2834,Manufacturing,Pharmaceutical Preparations
+CLF,1000,Energy,Metal Mining
+AWR,4941,Utilities,Water Supply
+FA,7374,Technology,Services-Computer Processing & Data Preparation
+USLM,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+CBU,6021,Financials,National Commercial Banks
+FHB,6022,Financials,State Commercial Banks
+ALHC,6324,Financials,Hospital & Medical Service Plans
+WSBC,6021,Financials,National Commercial Banks
+HOG,3751,Manufacturing,"Motorcycles, Bicycles & Parts"
+ATS,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+MTSR,,Unknown,
+ATHM,7374,Technology,Services-Computer Processing & Data Preparation
+SSL,1311,Energy,Crude Petroleum & Natural Gas
+GBTG,4700,Other,Transportation Services
+AGYS,7373,Technology,Services-Computer Integrated Systems Design
+WOR,3310,Manufacturing,"Steel Works, Blast Furnaces & Rolling & Finishing Mills"
+IAC,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+SGRY,8062,Health Services,"Services-General Medical & Surgical Hospitals, NEC"
+DRVN,7500,Other,"Services-Automotive Repair, Services & Parking"
+MRCY,3670,Manufacturing,Electronic Components & Accessories
+PATK,3714,Manufacturing,Motor Vehicle Parts & Accessories
+LZMH,7371,Technology,Services-Computer Programming Services
+APAM,6282,Financials,Investment Advice
+EBC,6035,Financials,"Savings Institution, Federally Chartered"
+AGX,1700,Other,Construction - Special Trade Contractors
+CLVT,7374,Technology,Services-Computer Processing & Data Preparation
+GMS,5030,Wholesale,Wholesale-Lumber & Other Construction Materials
+BTDR,6199,Financials,Finance Services
+PTON,3949,Manufacturing,"Sporting & Athletic Goods, NEC"
+DEI,6798,Financials,Real Estate Investment Trusts
+UAA,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+PRKA,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+GNW,6311,Financials,Life Insurance
+DAVE,6199,Financials,Finance Services
+ALRM,7372,Technology,Services-Prepackaged Software
+MHO,1531,Other,Operative Builders
+BSM,1311,Energy,Crude Petroleum & Natural Gas
+PTGX,2834,Manufacturing,Pharmaceutical Preparations
+WHD,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+TAC,4911,Utilities,Electric Services
+BUR,6199,Financials,Finance Services
+IPGP,3674,Manufacturing,Semiconductors & Related Devices
+FIBK,6022,Financials,State Commercial Banks
+POWI,3674,Manufacturing,Semiconductors & Related Devices
+PRVA,8000,Health Services,Services-Health Services
+CRNX,2834,Manufacturing,Pharmaceutical Preparations
+RSI,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+CPK,4923,Utilities,Natural Gas Transmisison & Distribution
+APLE,6798,Financials,Real Estate Investment Trusts
+MGRC,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+IRDM,4899,Telecom,"Communications Services, NEC"
+HWKN,5160,Wholesale,Wholesale-Chemicals & Allied Products
+KNTK,4922,Utilities,Natural Gas Transmission
+SIG,5944,Retail,Retail-Jewelry Stores
+CRGY,1311,Energy,Crude Petroleum & Natural Gas
+SOC,1311,Energy,Crude Petroleum & Natural Gas
+CWT,4941,Utilities,Water Supply
+CSQ,,Unknown,
+MPW,6798,Financials,Real Estate Investment Trusts
+CON,8093,Health Services,"Services-Specialty Outpatient Facilities, NEC"
+VAL,1381,Energy,Drilling Oil & Gas Wells
+ASO,5940,Retail,Retail-Miscellaneous Shopping Goods Stores
+UEC,1090,Energy,Miscellaneous Metal Ores
+SRRK,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+FCPT,6798,Financials,Real Estate Investment Trusts
+CAKE,5812,Retail,Retail-Eating  Places
+HSAI,3569,Manufacturing,"General Industrial Machinery & Equipment, NEC"
+OUT,6798,Financials,Real Estate Investment Trusts
+AFLYY,,Unknown,
+SM,1311,Energy,Crude Petroleum & Natural Gas
+DXC,7374,Technology,Services-Computer Processing & Data Preparation
+GEF,3412,Manufacturing,"Metal Shipping Barrels, Drums, Kegs & Pails"
+BWIN,6411,Financials,"Insurance Agents, Brokers & Service"
+NOG,1311,Energy,Crude Petroleum & Natural Gas
+AZZ,3470,Manufacturing,"Coating, Engraving & Allied Services"
+TPH,1531,Other,Operative Builders
+TGNA,4833,Telecom,Television Broadcasting Stations
+BOH,6022,Financials,State Commercial Banks
+TTAM,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+NMRK,6531,Financials,Real Estate Agents & Managers (For Others)
+DOOO,3790,Manufacturing,Miscellaneous Transportation Equipment
+CIVI,1311,Energy,Crude Petroleum & Natural Gas
+VSEC,8711,Health Services,Services-Engineering Services
+NOMD,2000,Manufacturing,Food and Kindred Products
+HYPMY,,Unknown,
+AMBA,3674,Manufacturing,Semiconductors & Related Devices
+CSAN,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+PAR,3578,Technology,Calculating & Accounting Machines (No Electronic Computers)
+PRK,6021,Financials,National Commercial Banks
+AKR,6798,Financials,Real Estate Investment Trusts
+LU,6199,Financials,Finance Services
+PRGS,7372,Technology,Services-Prepackaged Software
+INDB,6022,Financials,State Commercial Banks
+SAND,1040,Energy,Gold and Silver Ores
+CHEF,5141,Wholesale,"Wholesale-Groceries, General Line"
+STR,1311,Energy,Crude Petroleum & Natural Gas
+PAGS,7374,Technology,Services-Computer Processing & Data Preparation
+MLCO,7011,Leisure,Hotels & Motels
+CLSK,6199,Financials,Finance Services
+PRKS,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+CVBF,6022,Financials,State Commercial Banks
+EXG,,Unknown,
+NAD,,Unknown,
+DOCN,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+BKU,6035,Financials,"Savings Institution, Federally Chartered"
+SEB,5150,Wholesale,Wholesale-Farm Product Raw Materials
+GRBK,1531,Other,Operative Builders
+SAM,2082,Manufacturing,Malt Beverages
+BATRA,7900,Leisure,Services-Amusement & Recreation Services
+SMSEY,8880,Health Services,American Depositary Receipts
+CCU,2082,Manufacturing,Malt Beverages
+JOE,6552,Financials,Land Subdividers & Developers (No Cemeteries)
+RXO,4700,Other,Transportation Services
+AIFU,6411,Financials,"Insurance Agents, Brokers & Service"
+HAFN,4700,Other,Transportation Services
+NVG,,Unknown,
+PTXKY,8880,Health Services,American Depositary Receipts
+JPC,,Unknown,
+LXP,6798,Financials,Real Estate Investment Trusts
+VTMX,6500,Financials,Real Estate
+WNS,7389,Technology,"Services-Business Services, NEC"
+PTY,,Unknown,
+TAGYY,,Unknown,
+UTF,,Unknown,
+JOYY,7374,Technology,Services-Computer Processing & Data Preparation
+YELP,7200,Leisure,Services-Personal Services
+PAYO,7389,Technology,"Services-Business Services, NEC"
+RNW,4911,Utilities,Electric Services
+SKWD,6331,Financials,"Fire, Marine & Casualty Insurance"
+KAR,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+MQ,7372,Technology,Services-Prepackaged Software
+MYRG,1623,Other,"Water, Sewer, Pipeline, Comm & Power Line Construction"
+BB,7372,Technology,Services-Prepackaged Software
+DAN,3714,Manufacturing,Motor Vehicle Parts & Accessories
+HCC,1220,Energy,Silver Ores
+WRBY,3851,Manufacturing,Ophthalmic Goods
+TBBK,6021,Financials,National Commercial Banks
+UE,6500,Financials,Real Estate
+TR,2060,Manufacturing,Sugar & Confectionery Products
+MLTX,2834,Manufacturing,Pharmaceutical Preparations
+YETI,3949,Manufacturing,"Sporting & Athletic Goods, NEC"
+FORM,3674,Manufacturing,Semiconductors & Related Devices
+HURN,8742,Health Services,Services-Management Consulting Services
+ALG,3523,Manufacturing,Farm Machinery & Equipment
+RLX,2111,Manufacturing,Cigarettes
+BFH,6141,Financials,Personal Credit Institutions
+NSP,7363,Technology,Services-Help Supply Services
+BGM,2834,Manufacturing,Pharmaceutical Preparations
+AYR,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+GCMG,6282,Financials,Investment Advice
+CXW,6798,Financials,Real Estate Investment Trusts
+ADX,,Unknown,
+SSRM,6795,Financials,Mineral Royalty Traders
+ENVA,6141,Financials,Personal Credit Institutions
+CURB,6500,Financials,Real Estate
+LMND,6331,Financials,"Fire, Marine & Casualty Insurance"
+SFNC,6021,Financials,National Commercial Banks
+MANU,7900,Leisure,Services-Amusement & Recreation Services
+SAH,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+QS,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+GSAT,4899,Telecom,"Communications Services, NEC"
+DBC,6221,Financials,Commodity Contracts Brokers & Dealers
+GOF,,Unknown,
+RNG,7374,Technology,Services-Computer Processing & Data Preparation
+GENI,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+LFST,8000,Health Services,Services-Health Services
+HCM,2834,Manufacturing,Pharmaceutical Preparations
+IMVT,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+ASGN,7363,Technology,Services-Help Supply Services
+AMBP,3411,Manufacturing,Metal Cans
+LIVN,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+OSSUY,8880,Health Services,American Depositary Receipts
+APPN,7372,Technology,Services-Prepackaged Software
+OGN,2834,Manufacturing,Pharmaceutical Preparations
+CVI,2911,Manufacturing,Petroleum Refining
+EPAC,3590,Manufacturing,Misc Industrial & Commercial Machinery & Equipment
+MCW,7500,Other,"Services-Automotive Repair, Services & Parking"
+FFBC,6021,Financials,National Commercial Banks
+CCOI,4899,Telecom,"Communications Services, NEC"
+TMC,1000,Energy,Metal Mining
+ETY,,Unknown,
+VAC,6531,Financials,Real Estate Agents & Managers (For Others)
+WD,6199,Financials,Finance Services
+CWK,6500,Financials,Real Estate
+EVTC,7374,Technology,Services-Computer Processing & Data Preparation
+VC,3714,Manufacturing,Motor Vehicle Parts & Accessories
+OLN,2800,Manufacturing,Chemicals & Allied Products
+ESRT,6798,Financials,Real Estate Investment Trusts
+WB,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+MGNI,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+SYNA,3674,Manufacturing,Semiconductors & Related Devices
+ENLT,4911,Utilities,Electric Services
+NZF,,Unknown,
+WAFD,6021,Financials,National Commercial Banks
+ASH,5160,Wholesale,Wholesale-Chemicals & Allied Products
+SPNT,6331,Financials,"Fire, Marine & Casualty Insurance"
+PENN,7011,Leisure,Hotels & Motels
+AIR,3720,Manufacturing,Aircraft & Parts
+FL,5661,Retail,Retail-Shoe Stores
+MEOH,2860,Manufacturing,Industrial Organic Chemicals
+PSNY,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+HTZ,7510,Other,Services-Auto Rental & Leasing (No Drivers)
+ATKR,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+LCII,3714,Manufacturing,Motor Vehicle Parts & Accessories
+PII,3790,Manufacturing,Miscellaneous Transportation Equipment
+DKL,4610,Other,Pipe Lines (No Natural Gas)
+RIG,1381,Energy,Drilling Oil & Gas Wells
+BBU,1700,Other,Construction - Special Trade Contractors
+SLVM,2621,Manufacturing,Paper Mills
+BCRX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+XENE,2834,Manufacturing,Pharmaceutical Preparations
+PBF,2911,Manufacturing,Petroleum Refining
+GTX,3714,Manufacturing,Motor Vehicle Parts & Accessories
+NWL,3089,Manufacturing,"Plastics Products, NEC"
+NBTB,6021,Financials,National Commercial Banks
+FRME,6021,Financials,National Commercial Banks
+LEU,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+DV,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+JJSF,2052,Manufacturing,Cookies & Crackers
+PTEN,1381,Energy,Drilling Oil & Gas Wells
+GDV,,Unknown,
+BANC,6021,Financials,National Commercial Banks
+BKE,5651,Retail,Retail-Family Clothing Stores
+WLY,2731,Manufacturing,Books: Publishing or  Publishing & Printing
+PFS,6035,Financials,"Savings Institution, Federally Chartered"
+SYBT,6022,Financials,State Commercial Banks
+FINV,6163,Financials,Loan Brokers
+STRA,8200,Health Services,Services-Educational Services
+CXM,7372,Technology,Services-Prepackaged Software
+MIRM,2834,Manufacturing,Pharmaceutical Preparations
+TSLX,,Unknown,
+HNI,2522,Manufacturing,Office Furniture (No Wood)
+IBRX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+WEN,5810,Retail,Retail-Eating & Drinking Places
+ARWR,2834,Manufacturing,Pharmaceutical Preparations
+IVT,6798,Financials,Real Estate Investment Trusts
+EXTR,3576,Technology,Computer Communications Equipment
+SBCF,6022,Financials,State Commercial Banks
+NVCR,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+APGE,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+IREN,6199,Financials,Finance Services
+PRDO,8200,Health Services,Services-Educational Services
+BANR,6022,Financials,State Commercial Banks
+IOSP,2800,Manufacturing,Chemicals & Allied Products
+HG,6331,Financials,"Fire, Marine & Casualty Insurance"
+RAMP,7374,Technology,Services-Computer Processing & Data Preparation
+SIMO,3674,Manufacturing,Semiconductors & Related Devices
+QDEL,2835,Manufacturing,In Vitro & In Vivo Diagnostic Substances
+APLS,2834,Manufacturing,Pharmaceutical Preparations
+CPRI,3100,Manufacturing,Leather & Leather Products
+ZGN,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+DIOD,3674,Manufacturing,Semiconductors & Related Devices
+ARDT,8062,Health Services,"Services-General Medical & Surgical Hospitals, NEC"
+AAPG,2834,Manufacturing,Pharmaceutical Preparations
+VCEL,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+TRMK,6021,Financials,National Commercial Banks
+VCYT,8071,Health Services,Services-Medical Laboratories
+ACHC,8093,Health Services,"Services-Specialty Outpatient Facilities, NEC"
+TRN,3743,Manufacturing,Railroad Equipment
+ESBA,6798,Financials,Real Estate Investment Trusts
+ADUS,8082,Health Services,Services-Home Health Care Services
+DBRG,6282,Financials,Investment Advice
+POWL,3613,Manufacturing,Switchgear & Switchboard Apparatus
+AESI,1311,Energy,Crude Petroleum & Natural Gas
+PK,7011,Leisure,Hotels & Motels
+CENT,5190,Wholesale,Wholesale-Miscellaneous Nondurable Goods
+PPBI,6022,Financials,State Commercial Banks
+TDC,7372,Technology,Services-Prepackaged Software
+HUBG,4731,Other,Arrangement of  Transportation of  Freight & Cargo
+ZIM,4412,Other,Deep Sea Foreign Transportation of  Freight
+PAX,6282,Financials,Investment Advice
+FIVN,7374,Technology,Services-Computer Processing & Data Preparation
+UPWK,7374,Technology,Services-Computer Processing & Data Preparation
+WMK,5411,Retail,Retail-Grocery Stores
+TRUP,6324,Financials,Hospital & Medical Service Plans
+VIAV,3674,Manufacturing,Semiconductors & Related Devices
+BBUC,1700,Other,Construction - Special Trade Contractors
+OXLC,,Unknown,
+KYN,,Unknown,
+SID,3310,Manufacturing,"Steel Works, Blast Furnaces & Rolling & Finishing Mills"
+TDW,4400,Other,Water Transportation
+CEPU,4911,Utilities,Electric Services
+AVDX,7372,Technology,Services-Prepackaged Software
+STNG,4412,Other,Deep Sea Foreign Transportation of  Freight
+OI,3221,Manufacturing,Glass Containers
+BLTE,2834,Manufacturing,Pharmaceutical Preparations
+COCO,2080,Manufacturing,Beverages
+CXBMF,,Unknown,
+FBK,6022,Financials,State Commercial Banks
+NEXT,4923,Utilities,Natural Gas Transmisison & Distribution
+KNSA,2834,Manufacturing,Pharmaceutical Preparations
+AIN,2221,Manufacturing,"Broadwoven Fabric Mills, Man Made Fiber & Silk"
+TGI,3720,Manufacturing,Aircraft & Parts
+BUSE,6022,Financials,State Commercial Banks
+WGS,8000,Health Services,Services-Health Services
+ROOT,6331,Financials,"Fire, Marine & Casualty Insurance"
+EFSC,6022,Financials,State Commercial Banks
+MNTN,7310,Technology,Services-Advertising
+TPC,1540,Other,General Bldg Contractors - Nonresidential Bldgs
+OSW,7997,Leisure,Services-Membership Sports & Recreation Clubs
+AGM,6111,Financials,Federal & Federally-Sponsored Credit Agencies
+NATL,3578,Technology,Calculating & Accounting Machines (No Electronic Computers)
+HUN,2800,Manufacturing,Chemicals & Allied Products
+GEL,4610,Other,Pipe Lines (No Natural Gas)
+KWR,2990,Manufacturing,Miscellaneous Products of  Petroleum & Coal
+MAG,1040,Energy,Gold and Silver Ores
+HRMY,2834,Manufacturing,Pharmaceutical Preparations
+REVG,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+UTI,8200,Health Services,Services-Educational Services
+MAN,7363,Technology,Services-Help Supply Services
+GLPG,2834,Manufacturing,Pharmaceutical Preparations
+CGON,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+OII,1389,Energy,"Oil & Gas Field Services, NEC"
+LGND,2834,Manufacturing,Pharmaceutical Preparations
+VSH,3670,Manufacturing,Electronic Components & Accessories
+LION,7812,Other,Services-Motion Picture & Video Tape Production
+AEO,5651,Retail,Retail-Family Clothing Stores
+NAMS,2834,Manufacturing,Pharmaceutical Preparations
+CLM,,Unknown,
+USA,,Unknown,
+NMAX,4833,Telecom,Television Broadcasting Stations
+VICR,3679,Manufacturing,"Electronic Components, NEC"
+DFH,1531,Other,Operative Builders
+LBRT,1389,Energy,"Oil & Gas Field Services, NEC"
+PINC,8741,Health Services,Services-Management Services
+ACLS,3559,Manufacturing,"Special Industry Machinery, NEC"
+HTH,6022,Financials,State Commercial Banks
+CSGS,7374,Technology,Services-Computer Processing & Data Preparation
+DNLI,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+FOLD,2834,Manufacturing,Pharmaceutical Preparations
+SEI,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+AAPI,6411,Financials,"Insurance Agents, Brokers & Service"
+ABR,6798,Financials,Real Estate Investment Trusts
+KYMR,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+SEM,8060,Health Services,Services-Hospitals
+NIC,6021,Financials,National Commercial Banks
+SBLK,4412,Other,Deep Sea Foreign Transportation of  Freight
+HCI,6331,Financials,"Fire, Marine & Casualty Insurance"
+BKV,1311,Energy,Crude Petroleum & Natural Gas
+ENOV,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+OFG,6022,Financials,State Commercial Banks
+SMA,6798,Financials,Real Estate Investment Trusts
+SHOO,3140,Manufacturing,"Footwear, (No Rubber)"
+MTX,2810,Manufacturing,Industrial Inorganic Chemicals
+FIHL,6331,Financials,"Fire, Marine & Casualty Insurance"
+PLUS,5045,Wholesale,Wholesale-Computers & Peripheral Equipment & Software
+PBI,3579,Technology,"Office Machines, NEC"
+HE,4911,Utilities,Electric Services
+CERT,7372,Technology,Services-Prepackaged Software
+UNFI,5141,Wholesale,"Wholesale-Groceries, General Line"
+FSM,1040,Energy,Gold and Silver Ores
+EVCM,7372,Technology,Services-Prepackaged Software
+JBLU,4512,Other,"Air Transportation, Scheduled"
+LMAT,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+CASH,6021,Financials,National Commercial Banks
+ATEC,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+DHT,4412,Other,Deep Sea Foreign Transportation of  Freight
+CMBT,4412,Other,Deep Sea Foreign Transportation of  Freight
+PCT,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+NTB,6029,Financials,"Commercial Banks, NEC"
+DBD,3578,Technology,Calculating & Accounting Machines (No Electronic Computers)
+SXI,3580,Manufacturing,Refrigeration & Service Industry Machinery
+SUPN,2834,Manufacturing,Pharmaceutical Preparations
+QUBT,7372,Technology,Services-Prepackaged Software
+INSW,4400,Other,Water Transportation
+KEN,4911,Utilities,Electric Services
+PLTK,7374,Technology,Services-Computer Processing & Data Preparation
+RXRX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+GLP,5171,Wholesale,Wholesale-Petroleum Bulk Stations & Terminals
+SHO,7011,Leisure,Hotels & Motels
+PGNY,8090,Health Services,"Services-Misc Health & Allied Services, NEC"
+HTO,4941,Utilities,Water Supply
+CTRI,4923,Utilities,Natural Gas Transmisison & Distribution
+HMN,6331,Financials,"Fire, Marine & Casualty Insurance"
+AGIO,2834,Manufacturing,Pharmaceutical Preparations
+CNMD,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+PRM,2800,Manufacturing,Chemicals & Allied Products
+IHS,4812,Telecom,Radiotelephone Communications
+HBI,5600,Retail,Retail-Apparel & Accessory Stores
+TARS,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+NUV,,Unknown,
+GAB,,Unknown,
+NXRT,6798,Financials,Real Estate Investment Trusts
+UFPT,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+PHIN,3714,Manufacturing,Motor Vehicle Parts & Accessories
+PROK,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+ROCK,3310,Manufacturing,"Steel Works, Blast Furnaces & Rolling & Finishing Mills"
+LZB,2510,Manufacturing,Household Furniture
+CSTM,3341,Manufacturing,Secondary Smelting & Refining of  Nonferrous Metals
+RVT,,Unknown,
+CNTA,2834,Manufacturing,Pharmaceutical Preparations
+MSGE,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+TRIP,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+GNL,6798,Financials,Real Estate Investment Trusts
+IDYA,2834,Manufacturing,Pharmaceutical Preparations
+FBNC,6022,Financials,State Commercial Banks
+XMTR,7389,Technology,"Services-Business Services, NEC"
+CDLR,4412,Other,Deep Sea Foreign Transportation of  Freight
+MSDL,,Unknown,
+CHCO,6021,Financials,National Commercial Banks
+EVT,,Unknown,
+NN,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+KLIC,3674,Manufacturing,Semiconductors & Related Devices
+TWST,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+BTU,1221,Energy,Bituminous Coal & Lignite Surface Mining
+LZ,7374,Technology,Services-Computer Processing & Data Preparation
+BEAM,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+PDO,,Unknown,
+BHC,2834,Manufacturing,Pharmaceutical Preparations
+STC,6361,Financials,Title Insurance
+AILIH,4931,Utilities,Electric & Other Services Combined
+STEW,,Unknown,
+OUTKY,,Unknown,
+EDN,4911,Utilities,Electric Services
+NTCT,7373,Technology,Services-Computer Integrated Systems Design
+CNXN,5961,Retail,Retail-Catalog & Mail-Order Houses
+KARO,7372,Technology,Services-Prepackaged Software
+ATRC,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+APLD,7374,Technology,Services-Computer Processing & Data Preparation
+PLYA,7011,Leisure,Hotels & Motels
+AFYA,8200,Health Services,Services-Educational Services
+BAK,2860,Manufacturing,Industrial Organic Chemicals
+ENR,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+NWN,4924,Utilities,Natural Gas Distribution
+AMPL,7372,Technology,Services-Prepackaged Software
+FDP,0100,Other,Agricultural Production-Crops
+LOMA,3241,Manufacturing,"Cement, Hydraulic"
+VRE,6798,Financials,Real Estate Investment Trusts
+TRMD,4412,Other,Deep Sea Foreign Transportation of  Freight
+NYAX,7372,Technology,Services-Prepackaged Software
+FCF,6021,Financials,National Commercial Banks
+VSCO,5621,Retail,Retail-Women's Clothing Stores
+RQI,,Unknown,
+HUT,6199,Financials,Finance Services
+KMT,3541,Manufacturing,"Machine Tools, Metal Cutting Types"
+CUBI,6022,Financials,State Commercial Banks
+CCS,1531,Other,Operative Builders
+OPRA,7372,Technology,Services-Prepackaged Software
+ARQT,2834,Manufacturing,Pharmaceutical Preparations
+WERN,4213,Other,Trucking (No Local)
+MTRN,3460,Manufacturing,Metal Forgings & Stampings
+GIBO,7372,Technology,Services-Prepackaged Software
+NDOI,,Unknown,
+BWLP,4700,Other,Transportation Services
+LTC,6798,Financials,Real Estate Investment Trusts
+TY,,Unknown,
+CLOV,6324,Financials,Hospital & Medical Service Plans
+MNR,1311,Energy,Crude Petroleum & Natural Gas
+NHC,8051,Health Services,Services-Skilled Nursing Care Facilities
+GTY,6500,Financials,Real Estate
+SG,5812,Retail,Retail-Eating  Places
+SVV,5900,Retail,Retail-Miscellaneous Retail
+IMCR,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+ARCO,5812,Retail,Retail-Eating  Places
+FLOC,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+SPNS,7372,Technology,Services-Prepackaged Software
+BHVN,2834,Manufacturing,Pharmaceutical Preparations
+SDGR,2834,Manufacturing,Pharmaceutical Preparations
+DRH,6798,Financials,Real Estate Investment Trusts
+EVEX,3721,Manufacturing,Aircraft
+IIPR,6500,Financials,Real Estate
+EVO,2834,Manufacturing,Pharmaceutical Preparations
+WKC,5172,Wholesale,Wholesale-Petroleum & Petroleum Products (No Bulk Stations)
+ENVX,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+NWBI,6021,Financials,National Commercial Banks
+PWP,6199,Financials,Finance Services
+ETV,,Unknown,
+IQ,7841,Other,Services-Video Tape Rental
+NAC,,Unknown,
+IDT,4813,Telecom,Telephone Communications (No Radiotelephone)
+DAC,4412,Other,Deep Sea Foreign Transportation of  Freight
+IRON,2834,Manufacturing,Pharmaceutical Preparations
+RUN,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+ECAT,,Unknown,
+ICFI,8742,Health Services,Services-Management Consulting Services
+FORTY,7371,Technology,Services-Computer Programming Services
+BCAT,,Unknown,
+NGVT,2800,Manufacturing,Chemicals & Allied Products
+DNOW,3533,Manufacturing,Oil & Gas Field Machinery & Equipment
+AAT,6798,Financials,Real Estate Investment Trusts
+PACS,8051,Health Services,Services-Skilled Nursing Care Facilities
+MCRI,7011,Leisure,Hotels & Motels
+DNN,1090,Energy,Miscellaneous Metal Ores
+MNFYY,,Unknown,
+VYX,3578,Technology,Calculating & Accounting Machines (No Electronic Computers)
+LKFN,6022,Financials,State Commercial Banks
+DFIN,7380,Technology,Services-Miscellaneous Business Services
+BKD,8050,Health Services,Services-Nursing & Personal Care Facilities
+SII,6199,Financials,Finance Services
+AMR,1221,Energy,Bituminous Coal & Lignite Surface Mining
+CC,2800,Manufacturing,Chemicals & Allied Products
+AMC,7830,Other,Services-Motion Picture Theaters
+BLX,6029,Financials,"Commercial Banks, NEC"
+HP,1381,Energy,Drilling Oil & Gas Wells
+ETG,,Unknown,
+LNN,3523,Manufacturing,Farm Machinery & Equipment
+EYE,3851,Manufacturing,Ophthalmic Goods
+CENX,3334,Manufacturing,Primary Production of  Aluminum
+TNK,4400,Other,Water Transportation
+CLBK,6035,Financials,"Savings Institution, Federally Chartered"
+INDV,2834,Manufacturing,Pharmaceutical Preparations
+BDJ,,Unknown,
+BV,0700,Other,Agricultural Services
+TIGR,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+OLO,7389,Technology,"Services-Business Services, NEC"
+NABL,7372,Technology,Services-Prepackaged Software
+MBIN,6022,Financials,State Commercial Banks
+SRCE,6022,Financials,State Commercial Banks
+IMAX,3861,Manufacturing,Photographic Equipment & Supplies
+CGAU,1040,Energy,Gold and Silver Ores
+PSEC,,Unknown,
+HYT,,Unknown,
+ERO,1000,Energy,Metal Mining
+ARCB,4213,Other,Trucking (No Local)
+GB,7374,Technology,Services-Computer Processing & Data Preparation
+SEMR,7372,Technology,Services-Prepackaged Software
+WULF,6199,Financials,Finance Services
+EWTX,2834,Manufacturing,Pharmaceutical Preparations
+PGRE,6798,Financials,Real Estate Investment Trusts
+ACMR,3559,Manufacturing,"Special Industry Machinery, NEC"
+BTX,,Unknown,
+LSPD,7372,Technology,Services-Prepackaged Software
+HIMX,3674,Manufacturing,Semiconductors & Related Devices
+SDRL,1381,Energy,Drilling Oil & Gas Wells
+WINA,5900,Retail,Retail-Miscellaneous Retail
+KLC,8351,Health Services,Services-Child Day Care Services
+TUYA,7372,Technology,Services-Prepackaged Software
+NVEE,7380,Technology,Services-Miscellaneous Business Services
+KLG,,Unknown,
+TASK,7374,Technology,Services-Computer Processing & Data Preparation
+VVX,8744,Health Services,Services-Facilities Support Management Services
+UVV,5150,Wholesale,Wholesale-Farm Product Raw Materials
+PD,7372,Technology,Services-Prepackaged Software
+CARCY,,Unknown,
+LMB,1700,Other,Construction - Special Trade Contractors
+GRAL,8071,Health Services,Services-Medical Laboratories
+HLMN,3420,Manufacturing,"Cutlery, Handtools & General Hardware"
+PIII,8000,Health Services,Services-Health Services
+SPRY,2834,Manufacturing,Pharmaceutical Preparations
+GABC,6022,Financials,State Commercial Banks
+RPD,7372,Technology,Services-Prepackaged Software
+BMEZ,,Unknown,
+NG,1040,Energy,Gold and Silver Ores
+COUR,7372,Technology,Services-Prepackaged Software
+GOGL,4400,Other,Water Transportation
+LUNR,3812,Manufacturing,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+TALO,1311,Energy,Crude Petroleum & Natural Gas
+GOGO,4899,Telecom,"Communications Services, NEC"
+KN,3651,Manufacturing,Household Audio & Video Equipment
+SPB,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+KRP,1311,Energy,Crude Petroleum & Natural Gas
+VNET,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+JANX,2834,Manufacturing,Pharmaceutical Preparations
+GBX,3743,Manufacturing,Railroad Equipment
+SKE,1040,Energy,Gold and Silver Ores
+VITL,2000,Manufacturing,Food and Kindred Products
+TNDM,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+DGNX,7374,Technology,Services-Computer Processing & Data Preparation
+PZZA,5812,Retail,Retail-Eating  Places
+RVLV,5961,Retail,Retail-Catalog & Mail-Order Houses
+STBA,6022,Financials,State Commercial Banks
+WT,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+ADEA,4841,Telecom,Cable & Other Pay Television Services
+ARIS,1389,Energy,"Oil & Gas Field Services, NEC"
+FSCO,,Unknown,
+ARLO,3651,Manufacturing,Household Audio & Video Equipment
+BXMX,,Unknown,
+WWW,3140,Manufacturing,"Footwear, (No Rubber)"
+ELME,6798,Financials,Real Estate Investment Trusts
+BTT,,Unknown,
+UMH,6798,Financials,Real Estate Investment Trusts
+CMPO,6199,Financials,Finance Services
+PHR,7389,Technology,"Services-Business Services, NEC"
+NBHC,6021,Financials,National Commercial Banks
+STEL,6021,Financials,National Commercial Banks
+ADPT,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+MESO,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+TFIN,6022,Financials,State Commercial Banks
+GRDN,5912,Retail,Retail-Drug Stores and Proprietary Stores
+SUPV,6029,Financials,"Commercial Banks, NEC"
+CRTO,7311,Technology,Services-Advertising Agencies
+LOT,3711,Manufacturing,Motor Vehicles & Passenger Car Bodies
+OMCL,3571,Technology,Electronic Computers
+CCEC,4412,Other,Deep Sea Foreign Transportation of  Freight
+TNC,3580,Manufacturing,Refrigeration & Service Industry Machinery
+BSTZ,,Unknown,
+ARI,6798,Financials,Real Estate Investment Trusts
+JAMF,7372,Technology,Services-Prepackaged Software
+SILA,6798,Financials,Real Estate Investment Trusts
+HI,3990,Manufacturing,Miscellaneous Manufacturing Industries
+SPHR,7900,Leisure,Services-Amusement & Recreation Services
+RBCAA,6022,Financials,State Commercial Banks
+NAVI,6211,Financials,"Security Brokers, Dealers & Flotation Companies"
+GDRX,7374,Technology,Services-Computer Processing & Data Preparation
+TIC,7389,Technology,"Services-Business Services, NEC"
+DSL,,Unknown,
+ZD,4822,Telecom,Telegraph & Other Message Communications
+ETNB,2834,Manufacturing,Pharmaceutical Preparations
+GO,5411,Retail,Retail-Grocery Stores
+CET,0000,Other,
+DYN,2834,Manufacturing,Pharmaceutical Preparations
+LADR,6798,Financials,Real Estate Investment Trusts
+DRD,1040,Energy,Gold and Silver Ores
+LUXE,5961,Retail,Retail-Catalog & Mail-Order Houses
+GSG,6221,Financials,Commodity Contracts Brokers & Dealers
+VBTX,6022,Financials,State Commercial Banks
+CDRE,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+BHE,3672,Manufacturing,Printed Circuit Boards
+UPBD,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+GSBD,,Unknown,
+TVTX,2834,Manufacturing,Pharmaceutical Preparations
+CCB,6022,Financials,State Commercial Banks
+DOLE,0100,Other,Agricultural Production-Crops
+COMM,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+IAS,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+ARR,6798,Financials,Real Estate Investment Trusts
+DXPE,5084,Wholesale,Wholesale-Industrial Machinery & Equipment
+TCBK,6022,Financials,State Commercial Banks
+NTST,6798,Financials,Real Estate Investment Trusts
+STGW,7311,Technology,Services-Advertising Agencies
+NEOG,2835,Manufacturing,In Vitro & In Vivo Diagnostic Substances
+MVST,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+MNSKY,,Unknown,
+EOSE,3690,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies"
+RDFN,6531,Financials,Real Estate Agents & Managers (For Others)
+CBRL,5812,Retail,Retail-Eating  Places
+YUBCF,,Unknown,
+FLNG,4400,Other,Water Transportation
+HOPE,6021,Financials,National Commercial Banks
+DSGR,5080,Wholesale,"Wholesale-Machinery, Equipment & Supplies"
+BTE,1381,Energy,Drilling Oil & Gas Wells
+EPC,2844,Manufacturing,"Perfumes, Cosmetics & Other Toilet Preparations"
+WS,3310,Manufacturing,"Steel Works, Blast Furnaces & Rolling & Finishing Mills"
+JBGS,6798,Financials,Real Estate Investment Trusts
+ADNT,3714,Manufacturing,Motor Vehicle Parts & Accessories
+CMPUY,,Unknown,
+PX,6282,Financials,Investment Advice
+DMLP,1311,Energy,Crude Petroleum & Natural Gas
+CRCT,3559,Manufacturing,"Special Industry Machinery, NEC"
+FLYW,7389,Technology,"Services-Business Services, NEC"
+DX,6798,Financials,Real Estate Investment Trusts
+FUBO,7812,Other,Services-Motion Picture & Video Tape Production
+CRAI,8111,Health Services,Services-Legal Services
+TPB,2100,Manufacturing,Tobacco Products
+ALEX,6798,Financials,Real Estate Investment Trusts
+CLDX,2835,Manufacturing,In Vitro & In Vivo Diagnostic Substances
+MBC,2511,Manufacturing,"Wood Household Furniture, (No Upholstered)"
+PGY,6199,Financials,Finance Services
+GPCR,2834,Manufacturing,Pharmaceutical Preparations
+OCUL,2834,Manufacturing,Pharmaceutical Preparations
+NRP,1221,Energy,Bituminous Coal & Lignite Surface Mining
+MLNK,7372,Technology,Services-Prepackaged Software
+OCSL,,Unknown,
+CIFR,6199,Financials,Finance Services
+SHCO,7011,Leisure,Hotels & Motels
+HPK,1381,Energy,Drilling Oil & Gas Wells
+WABC,6021,Financials,National Commercial Banks
+LOB,6022,Financials,State Commercial Banks
+AORT,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+XHR,7011,Leisure,Hotels & Motels
+SONO,3651,Manufacturing,Household Audio & Video Equipment
+BST,,Unknown,
+GAM,0000,Other,
+ARHS,5712,Retail,Retail-Furniture Stores
+IBTA,7310,Technology,Services-Advertising
+CLMT,2911,Manufacturing,Petroleum Refining
+ANIP,2834,Manufacturing,Pharmaceutical Preparations
+SPT,7372,Technology,Services-Prepackaged Software
+MNKD,2834,Manufacturing,Pharmaceutical Preparations
+SA,1040,Energy,Gold and Silver Ores
+AZTA,3559,Manufacturing,"Special Industry Machinery, NEC"
+GTBIF,0100,Other,Agricultural Production-Crops
+INOD,7374,Technology,Services-Computer Processing & Data Preparation
+SCL,2840,Manufacturing,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+EVGO,7500,Other,"Services-Automotive Repair, Services & Parking"
+ATEN,3576,Technology,Computer Communications Equipment
+DEFT,6199,Financials,Finance Services
+ROG,2821,Manufacturing,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+SPH,5900,Retail,Retail-Miscellaneous Retail
+AGLY,8742,Health Services,Services-Management Consulting Services
+BLBD,3713,Manufacturing,Truck & Bus Bodies
+GIII,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+SAFT,6331,Financials,"Fire, Marine & Casualty Insurance"
+LQDA,2834,Manufacturing,Pharmaceutical Preparations
+AHCO,8082,Health Services,Services-Home Health Care Services
+NVTS,3674,Manufacturing,Semiconductors & Related Devices
+EVRI,7990,Leisure,Services-Miscellaneous Amusement & Recreation
+TDOC,8011,Health Services,Services-Offices & Clinics of  Doctors of  Medicine
+CMRE,4412,Other,Deep Sea Foreign Transportation of  Freight
+CRI,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+CTS,3672,Manufacturing,Printed Circuit Boards
+GOOS,2300,Manufacturing,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+LX,6199,Financials,Finance Services
+QQQX,,Unknown,
+MFIC,,Unknown,
+DGII,3576,Technology,Computer Communications Equipment
+BY,6022,Financials,State Commercial Banks
+VERA,2834,Manufacturing,Pharmaceutical Preparations
+LUCK,7900,Leisure,Services-Amusement & Recreation Services
+EOS,,Unknown,
+PLSE,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+BOW,6331,Financials,"Fire, Marine & Casualty Insurance"
+LEG,2510,Manufacturing,Household Furniture
+LGIH,1531,Other,Operative Builders
+EFC,6500,Financials,Real Estate
+PL,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment
+INVA,2834,Manufacturing,Pharmaceutical Preparations
+EH,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+ANDE,5150,Wholesale,Wholesale-Farm Product Raw Materials
+BBAI,7372,Technology,Services-Prepackaged Software
+CMRF,6798,Financials,Real Estate Investment Trusts
+EXPI,6531,Financials,Real Estate Agents & Managers (For Others)
+RDW,3760,Manufacturing,Guided Missiles & Space Vehicles & Parts
+AMPH,2834,Manufacturing,Pharmaceutical Preparations
+SCS,2522,Manufacturing,Office Furniture (No Wood)
+TILE,2273,Manufacturing,Carpets & Rugs
+VRTS,6282,Financials,Investment Advice
+IRS,6552,Financials,Land Subdividers & Developers (No Cemeteries)
+VSAT,4899,Telecom,"Communications Services, NEC"
+FVRR,7389,Technology,"Services-Business Services, NEC"
+IMKTA,5411,Retail,Retail-Grocery Stores
+PRA,6331,Financials,"Fire, Marine & Casualty Insurance"
+KALU,3350,Manufacturing,Rolling Drawing & Extruding of  Nonferrous Metals
+PCRX,2834,Manufacturing,Pharmaceutical Preparations
+WBTN,2741,Manufacturing,Miscellaneous Publishing
+VTEX,7372,Technology,Services-Prepackaged Software
+DK,2911,Manufacturing,Petroleum Refining
+HDL,5812,Retail,Retail-Eating  Places
+VECO,3559,Manufacturing,"Special Industry Machinery, NEC"
+BHLB,6036,Financials,"Savings Institutions, Not Federally Chartered"
+EIG,6331,Financials,"Fire, Marine & Casualty Insurance"
+MD,8060,Health Services,Services-Hospitals
+NNE,4911,Utilities,Electric Services
+TBLA,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+KMTS,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+PRG,7359,Technology,"Services-Equipment Rental & Leasing, NEC"
+EVV,,Unknown,
+GRPN,7311,Technology,Services-Advertising Agencies
+MAUTF,,Unknown,
+NMFC,,Unknown,
+ACDC,1389,Energy,"Oil & Gas Field Services, NEC"
+BRDG,6282,Financials,Investment Advice
+NMZ,,Unknown,
+ARMN,1040,Energy,Gold and Silver Ores
+UUUU,1400,Energy,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+CNNE,5810,Retail,Retail-Eating & Drinking Places
+LC,6141,Financials,Personal Credit Institutions
+NMM,4412,Other,Deep Sea Foreign Transportation of  Freight
+OPFI,6199,Financials,Finance Services
+DVAX,2834,Manufacturing,Pharmaceutical Preparations
+TWO,6798,Financials,Real Estate Investment Trusts
+QCRH,6022,Financials,State Commercial Banks
+MODG,3949,Manufacturing,"Sporting & Athletic Goods, NEC"
+PLAB,3674,Manufacturing,Semiconductors & Related Devices
+BFC,6021,Financials,National Commercial Banks
+JBI,3442,Manufacturing,"Metal Doors, Sash, Frames, Moldings & Trim"
+SFL,4412,Other,Deep Sea Foreign Transportation of  Freight
+USPH,8000,Health Services,Services-Health Services
+MLKN,2520,Manufacturing,Office Furniture
+ASTH,8742,Health Services,Services-Management Consulting Services
+NVAX,2836,Manufacturing,"Biological Products, (No Diagnostic Substances)"
+NFJ,6163,Financials,Loan Brokers
+AIV,6798,Financials,Real Estate Investment Trusts
+BFS,6798,Financials,Real Estate Investment Trusts
+THS,2030,Manufacturing,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+KBDC,,Unknown,
+ATRO,3728,Manufacturing,"Aircraft Parts & Auxiliary Equipment, NEC"
+DCOM,6021,Financials,National Commercial Banks
+PARR,1311,Energy,Crude Petroleum & Natural Gas
+YALA,7370,Technology,"Services-Computer Programming, Data Processing, Etc."
+UTZ,2090,Manufacturing,Miscellaneous Food Preparations & Kindred Products
+TXG,3826,Manufacturing,Laboratory Analytical Instruments
+MMI,6531,Financials,Real Estate Agents & Managers (For Others)
+CSWC,,Unknown,
+RLJ,6798,Financials,Real Estate Investment Trusts
+ALX,6798,Financials,Real Estate Investment Trusts
+ATUS,4841,Telecom,Cable & Other Pay Television Services
+TV,4833,Telecom,Television Broadcasting Stations
+FPF,,Unknown,
+CSR,6798,Financials,Real Estate Investment Trusts
+NGVC,5411,Retail,Retail-Grocery Stores
+UDMY,8200,Health Services,Services-Educational Services
+JFR,,Unknown,
+VRDN,2834,Manufacturing,Pharmaceutical Preparations
+DEA,6798,Financials,Real Estate Investment Trusts
+DEC,1311,Energy,Crude Petroleum & Natural Gas
+AMTD,6199,Financials,Finance Services
+PEB,6798,Financials,Real Estate Investment Trusts
+AMSC,3621,Manufacturing,Motors & Generators
+AUPH,2834,Manufacturing,Pharmaceutical Preparations
+AAMI,6282,Financials,Investment Advice
+UNIT,4813,Telecom,Telephone Communications (No Radiotelephone)
+MRC,5084,Wholesale,Wholesale-Industrial Machinery & Equipment
+TRS,3460,Manufacturing,Metal Forgings & Stampings
+MRTN,4213,Other,Trucking (No Local)
+DAO,8200,Health Services,Services-Educational Services
+PMT,6798,Financials,Real Estate Investment Trusts
+CWH,5500,Retail,Retail-Auto Dealers & Gasoline Stations
+SAFE,6798,Financials,Real Estate Investment Trusts
+CMPR,2750,Manufacturing,Commercial Printing
+CIM,6798,Financials,Real Estate Investment Trusts
+GDYN,7372,Technology,Services-Prepackaged Software
+PTA,,Unknown,
+BBSI,7363,Technology,Services-Help Supply Services
+BLFS,3845,Manufacturing,Electromedical & Electrotherapeutic Apparatus
+OBK,6022,Financials,State Commercial Banks
+FSLY,7372,Technology,Services-Prepackaged Software
+SSII,3841,Manufacturing,Surgical & Medical Instruments & Apparatus
+PEBO,6022,Financials,State Commercial Banks
+EXK,1040,Energy,Gold and Silver Ores
+OPK,2834,Manufacturing,Pharmaceutical Preparations
+ESTA,3842,Manufacturing,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+IGIC,6399,Financials,"Insurance Carriers, NEC"
+ARRY,3990,Manufacturing,Miscellaneous Manufacturing Industries
+PFBC,,Unknown,
+HLIT,3663,Manufacturing,Radio & Tv Broadcasting & Communications Equipment

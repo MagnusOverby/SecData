@@ -6,3 +6,4 @@ sec-edgar-downloader
 beautifulsoup4
 lxml
 matplotlib
+yfinance
