@@ -27,7 +27,8 @@ import duckdb
 import pandas as pd
 from datetime import datetime
 
-BASE_DIR = r"D:\code\SEC_Fundamentals"
+# Folder with the per-ticker CSVs. Override with SEC_FUNDAMENTALS_DIR (as the other scripts do).
+BASE_DIR = os.environ.get("SEC_FUNDAMENTALS_DIR", r"D:\code\SEC_Fundamentals")
 DB_PATH = os.path.join(BASE_DIR, "sec_fundamentals.duckdb")
 
 

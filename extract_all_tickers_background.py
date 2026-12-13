@@ -22,7 +22,7 @@ from GetData import GetAccountingData_Redux, set_identity, GetAllTickers
 # ============================================================================
 # Configuration
 # ============================================================================
-BASE_DIR = r"D:\code\SEC_Fundamentals"
+BASE_DIR = os.environ.get("SEC_FUNDAMENTALS_DIR", r"D:\code\SEC_Fundamentals")
 LOG_FILE = os.path.join(BASE_DIR, "extraction_log.txt")
 PROGRESS_FILE = os.path.join(BASE_DIR, "extraction_progress.csv")
 MAX_TICKERS = 2000  # Number of tickers to process

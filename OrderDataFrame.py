@@ -5,8 +5,6 @@ import glob
 import pandas as pd
 from collections import Counter
 import numpy as np
-import matplotlib.pyplot as plt
-import yfinance as yf
 # Base directory for CSV files. Override with SEC_FUNDAMENTALS_DIR
 BASE_DIR = os.environ.get('SEC_FUNDAMENTALS_DIR',  r"D:\code\SEC_Fundamentals")
 
@@ -2121,6 +2119,7 @@ if __name__=="__main__":
     df_cash = aggregator.load_and_standardize("cashflow")
     
     path = os.path.join(base_path, "summary_statement")
+    os.makedirs(path, exist_ok=True)   # not in git (data); missing in a fresh clone
     df_income.to_csv(os.path.join(path, "income_statement.csv"))
     df_balance.to_csv(os.path.join(path, "balance_sheet.csv"))
     df_cash.to_csv(os.path.join(path, "cashflow_statement.csv"))
