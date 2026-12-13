@@ -55,21 +55,19 @@ def TEST_HYPOTHESIS(df_ready,sectors_to_keep,col_to_test):
         pass
 
 if __name__=="__main__":
-    
-    path = r"D:\code\SEC_Fundamentals\summary_statement\summary_statement_with_features.csv"
+
+    path = r"D:\code\SEC_Fundamentals\edgar_unified_with_features.csv"
     df_ready = pd.read_csv(path)
     df_ready["inv_vol"] = df_ready["capex_vol_RND_xs"]
-    
+
     """
     x["capex_vol_base_xs"]    = inv_base_rate.rolling(window, min_periods=6).std()
     x["capex_vol_RND_xs"]      = inv_base_RND_rate.rolling(window,min_periods=6).std()
     x["capex_vol_advanced_xs"] = inv_blended_rate.rolling(window, min_periods=6).std()
     """
-    
+
     sectors = list(set(df_ready["sector"]))
-    #ni_growth_next
-    #rev_growth_next
     for s in sectors:
-        TEST_HYPOTHESIS(df_ready,[s],"rev_growth_next_xs")
-        TEST_HYPOTHESIS(df_ready,[s],"ni_growth_next_xs")
-        TEST_HYPOTHESIS(df_ready,[s],"shareholder_return_proxy_prev_xs")
+        TEST_HYPOTHESIS(df_ready,[s],"rev_growth_next_ys")
+        TEST_HYPOTHESIS(df_ready,[s],"ni_growth_next_ys")
+        TEST_HYPOTHESIS(df_ready,[s],"shareholder_return_proxy_next_ys")

@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+edgar
+sec-edgar-downloader
+beautifulsoup4
+lxml
+matplotlib
+yfinance

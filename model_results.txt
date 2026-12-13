@@ -1,0 +1,516 @@
+======================================================================
+  Accounting Signal Analysis
+======================================================================
+  Data:      D:\code\SEC_Fundamentals\edgar_unified_with_features.csv
+  Primary:   eps_growth_next (binary: sign of EPS growth)
+  Secondary: croa_growth_next (Cash ROA growth)
+  Tickers:   1,473
+  Rows:      65,323
+  Period:    2009-06-26 to 2025-12-22
+
+======================================================================
+  PRIMARY TARGET: eps_growth_next
+======================================================================
+
+======================================================================
+  Univariate Feature-Target Correlation (Spearman)
+======================================================================
+  Feature                                  rho      p-val   Dir
+  ──────────────────────────────────────────────────────────
+  ocf_assets_xs                        -0.0621   9.65e-57     -
+  accruals_bs_ratio_xs                  0.0507   3.99e-29     +
+  rev_mom_voladj_xs                     0.0503   6.14e-31     +
+  inv_base_xs                          -0.0442   1.30e-29     -
+  ni_mom_voladj_xs                      0.0427   8.89e-21     +
+  rev_growth_lag_xs                    -0.0383   5.57e-21     -
+  leverage_xs                          -0.0373   1.74e-21     -
+  ni_mom_xs                            -0.0359   3.40e-16     -
+  inv_base_RND_xs                      -0.0354   1.58e-19     -
+  inv_blended_xs                       -0.0329   3.91e-17     -
+  asset_growth_xs                       0.0317   1.12e-15     +
+  margin_stability_score_xs            -0.0268   6.23e-09     -
+  d_goodwill_assets_xs                  0.0266   1.68e-11     +
+  om_downside_semidev_xs               -0.0223   1.40e-06     -
+  om_vol_xs                            -0.0222   3.50e-07     -
+  size_total_assets_xs                  0.0210   8.30e-08     +
+  capex_vol_base_xs                    -0.0203   6.83e-07     -
+  shareholder_return_proxy_xs          -0.0202   1.62e-05     -
+  capex_dep_xs                          0.0179   1.22e-05     +
+  d_leverage_xs                         0.0177   7.95e-06     +
+  cogs_rev_mom_xs                      -0.0169   1.17e-03     -
+  gm_vol_xs                            -0.0147   5.86e-04     -
+  rev_mom_xs                            0.0138   1.14e-03     +
+  gm_mom_xs                             0.0137   8.88e-03     +
+  capex_vol_RND_xs                     -0.0135   9.60e-04     -
+  capex_vol_advanced_xs                -0.0110   7.42e-03     -
+  cogs_mom_xs                           0.0108   3.76e-02     +
+  d_sga_sales_xs                        0.0104   1.14e-02     +
+  gm_downside_semidev_xs               -0.0103   2.19e-02     -
+  intangeble_vol_xs                    -0.0095   2.04e-02     -
+  net_issuance_rate_xs                  0.0078   9.76e-02     +
+  shareholder_return_proxy_lag_xs      -0.0075   1.14e-01     -
+  d_gm_xs                              -0.0029   4.78e-01     -
+  RND_vol_xs                           -0.0022   5.98e-01     -
+  sgc_rate_xs                           0.0011   8.03e-01     +
+  om_mom_xs                             0.0010   8.34e-01     +
+  gross_prof_xs                         0.0010   8.12e-01     +
+  op_prof_xs                           -0.0001   9.76e-01     -
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2019-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 30,849 rows | Test: 34,474 rows
+  Base IC: 0.1640
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ni_mom_xs                             0.0421
+  gross_prof_xs                         0.0359
+  op_prof_xs                            0.0282
+  rev_growth_lag_xs                     0.0240
+  rev_mom_voladj_xs                     0.0139
+  ocf_assets_xs                         0.0086
+  ni_mom_voladj_xs                      0.0081
+  rev_mom_xs                            0.0074
+  asset_growth_xs                       0.0069
+  capex_dep_xs                          0.0048
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2020-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 35,059 rows | Test: 30,264 rows
+  Base IC: 0.1511
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  gross_prof_xs                         0.0374
+  ni_mom_xs                             0.0363
+  rev_growth_lag_xs                     0.0224
+  op_prof_xs                            0.0123
+  rev_mom_voladj_xs                     0.0098
+  ni_mom_voladj_xs                      0.0070
+  rev_mom_xs                            0.0054
+  capex_dep_xs                          0.0047
+  asset_growth_xs                       0.0042
+  net_issuance_rate_xs                  0.0037
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2021-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 39,322 rows | Test: 26,001 rows
+  Base IC: 0.1606
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  gross_prof_xs                         0.0402
+  ni_mom_xs                             0.0288
+  rev_growth_lag_xs                     0.0217
+  op_prof_xs                            0.0196
+  rev_mom_voladj_xs                     0.0143
+  ocf_assets_xs                         0.0085
+  net_issuance_rate_xs                  0.0078
+  ni_mom_voladj_xs                      0.0075
+  capex_dep_xs                          0.0063
+  om_mom_xs                             0.0050
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2022-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 44,021 rows | Test: 21,302 rows
+  Base IC: 0.1744
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  gross_prof_xs                         0.0556
+  ni_mom_xs                             0.0268
+  op_prof_xs                            0.0222
+  rev_growth_lag_xs                     0.0195
+  rev_mom_voladj_xs                     0.0164
+  ni_mom_voladj_xs                      0.0112
+  rev_mom_xs                            0.0099
+  ocf_assets_xs                         0.0092
+  net_issuance_rate_xs                  0.0059
+  asset_growth_xs                       0.0055
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2023-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 49,240 rows | Test: 16,083 rows
+  Base IC: 0.1649
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  gross_prof_xs                         0.0331
+  ni_mom_xs                             0.0304
+  rev_growth_lag_xs                     0.0268
+  rev_mom_voladj_xs                     0.0201
+  ni_mom_voladj_xs                      0.0158
+  op_prof_xs                            0.0150
+  net_issuance_rate_xs                  0.0057
+  om_mom_xs                             0.0057
+  cogs_rev_mom_xs                       0.0056
+  asset_growth_xs                       0.0045
+
+======================================================================
+  TABLE 1 — Subperiod Stability (XGBoost)
+======================================================================
+  Cutoff           Base IC    Train     Test
+  ───────────────────────────────────────
+  2019-01-01        0.1640   30,849   34,474
+  2020-01-01        0.1511   35,059   30,264
+  2021-01-01        0.1606   39,322   26,001
+  2022-01-01        0.1744   44,021   21,302
+  2023-01-01        0.1649   49,240   16,083
+
+======================================================================
+  TABLE 2 — Feature MDA Across Cutoffs (XGBoost)
+======================================================================
+  Feature                          2019   2020   2021   2022   2023     Avg
+  ─────────────────────────────────────────────────────────────────────────
+  gross_prof_xs                  0.0359 0.0374 0.0402 0.0556 0.0331  0.0404
+  ni_mom_xs                      0.0421 0.0363 0.0288 0.0268 0.0304  0.0329
+  rev_growth_lag_xs              0.0240 0.0224 0.0217 0.0195 0.0268  0.0229
+  op_prof_xs                     0.0282 0.0123 0.0196 0.0222 0.0150  0.0195
+  rev_mom_voladj_xs              0.0139 0.0098 0.0143 0.0164 0.0201  0.0149
+  ni_mom_voladj_xs               0.0081 0.0070 0.0075 0.0112 0.0158  0.0099
+  ocf_assets_xs                  0.0086 0.0031 0.0085 0.0092 0.0021  0.0063
+  rev_mom_xs                     0.0074 0.0054 0.0032 0.0099 0.0036  0.0059
+  asset_growth_xs                0.0069 0.0042 0.0041 0.0055 0.0045  0.0050
+  net_issuance_rate_xs           0.0018 0.0037 0.0078 0.0059 0.0057  0.0050
+  capex_dep_xs                   0.0048 0.0047 0.0063 0.0053 0.0032  0.0048
+  om_mom_xs                      0.0023 0.0021 0.0050 0.0039 0.0057  0.0038
+  cogs_rev_mom_xs                0.0018 0.0007 0.0038 0.0041 0.0056  0.0032
+  cogs_mom_xs                    0.0003 0.0022 0.0034 0.0052 0.0018  0.0026
+  accruals_bs_ratio_xs           0.0016 0.0005 0.0023 0.0051 0.0027  0.0024
+
+======================================================================
+  LOGISTIC REGRESSION BENCHMARK (cutoff=2020-01-01)
+======================================================================
+
+  Logit Base IC: 0.0649
+
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.0133
+  rev_mom_voladj_xs                     0.0132
+  ni_mom_voladj_xs                      0.0125
+  op_prof_xs                            0.0081
+  rev_growth_lag_xs                     0.0052
+  capex_dep_xs                          0.0036
+  intangeble_vol_xs                     0.0028
+  leverage_xs                           0.0027
+  margin_stability_score_xs             0.0026
+  cogs_mom_xs                           0.0024
+  om_mom_xs                             0.0022
+  inv_blended_xs                        0.0015
+  asset_growth_xs                       0.0011
+  capex_vol_RND_xs                      0.0009
+  ni_mom_xs                             0.0009
+  gross_prof_xs                         0.0006
+  cogs_rev_mom_xs                       0.0006
+  inv_base_xs                           0.0006
+  RND_vol_xs                            0.0002
+  gm_vol_xs                             0.0002
+  gm_downside_semidev_xs                0.0002
+  sgc_rate_xs                           0.0002
+  capex_vol_advanced_xs                 0.0001
+  om_vol_xs                             0.0001
+  om_downside_semidev_xs                0.0000
+  shareholder_return_proxy_xs           0.0000
+  shareholder_return_proxy_lag_xs      -0.0001
+  size_total_assets_xs                 -0.0001
+  accruals_bs_ratio_xs                 -0.0001
+  d_goodwill_assets_xs                 -0.0001
+  d_sga_sales_xs                       -0.0002
+  d_gm_xs                              -0.0002
+  d_leverage_xs                        -0.0003
+  net_issuance_rate_xs                 -0.0007
+  capex_vol_base_xs                    -0.0010
+  gm_mom_xs                            -0.0010
+  inv_base_RND_xs                      -0.0019
+  rev_mom_xs                           -0.0020
+
+======================================================================
+  TABLE 3 — XGBoost vs Logistic Regression (cutoff=2020)
+======================================================================
+  Model                      IC
+  ────────────────────────────
+  XGBoost                0.1511
+  Logistic Regression    0.0649
+  Non-linear gain        0.0862
+  Linear captures 43% of XGBoost IC
+
+  Feature                                  XGB    Logit     Diff
+  ───────────────────────────────────────────────────────────
+  gross_prof_xs                         0.0374   0.0006   0.0368
+  ni_mom_xs                             0.0363   0.0009   0.0354
+  rev_growth_lag_xs                     0.0224   0.0052   0.0172
+  op_prof_xs                            0.0123   0.0081   0.0042
+  rev_mom_voladj_xs                     0.0098   0.0132  -0.0033
+  ni_mom_voladj_xs                      0.0070   0.0125  -0.0055
+  rev_mom_xs                            0.0054  -0.0020   0.0074
+  capex_dep_xs                          0.0047   0.0036   0.0012
+  asset_growth_xs                       0.0042   0.0011   0.0030
+  net_issuance_rate_xs                  0.0037  -0.0007   0.0043
+  ocf_assets_xs                         0.0031   0.0133  -0.0102
+  gm_vol_xs                             0.0028   0.0002   0.0026
+  d_gm_xs                               0.0025  -0.0002   0.0027
+  cogs_mom_xs                           0.0022   0.0024  -0.0002
+  d_sga_sales_xs                        0.0022  -0.0002   0.0024
+
+
+======================================================================
+  SECONDARY TARGET: croa_growth_next (OCF / Total Assets growth)
+======================================================================
+
+======================================================================
+  Univariate Feature-Target Correlation (Spearman)
+======================================================================
+  Feature                                  rho      p-val   Dir
+  ──────────────────────────────────────────────────────────
+  accruals_bs_ratio_xs                  0.1359  6.94e-200     +
+  ocf_assets_xs                        -0.0978  3.35e-138     -
+  RND_vol_xs                            0.0464   8.20e-30     +
+  net_issuance_rate_xs                 -0.0444   3.11e-21     -
+  d_leverage_xs                         0.0309   5.47e-15     +
+  d_sga_sales_xs                       -0.0293   1.22e-12     -
+  rev_growth_lag_xs                     0.0262   1.40e-10     +
+  rev_mom_voladj_xs                     0.0245   1.68e-08     +
+  leverage_xs                           0.0238   1.24e-09     +
+  op_prof_xs                            0.0237   2.22e-07     +
+  ni_mom_voladj_xs                      0.0223   1.01e-06     +
+  sgc_rate_xs                           0.0223   1.12e-06     +
+  inv_blended_xs                        0.0222   1.52e-08     +
+  inv_base_RND_xs                       0.0211   7.46e-08     +
+  shareholder_return_proxy_xs          -0.0195   3.44e-05     -
+  size_total_assets_xs                  0.0185   2.43e-06     +
+  capex_dep_xs                          0.0179   1.22e-05     +
+  intangeble_vol_xs                     0.0164   6.03e-05     +
+  d_goodwill_assets_xs                  0.0164   3.44e-05     +
+  cogs_rev_mom_xs                      -0.0159   2.34e-03     -
+  om_mom_xs                             0.0143   2.85e-03     +
+  gm_mom_xs                             0.0143   6.18e-03     +
+  gm_downside_semidev_xs                0.0137   2.47e-03     +
+  asset_growth_xs                       0.0129   1.10e-03     +
+  margin_stability_score_xs            -0.0129   5.30e-03     -
+  capex_vol_advanced_xs                 0.0121   3.02e-03     +
+  om_downside_semidev_xs                0.0102   2.77e-02     +
+  om_vol_xs                             0.0094   3.18e-02     +
+  cogs_mom_xs                           0.0077   1.41e-01     +
+  rev_mom_xs                            0.0061   1.46e-01     +
+  d_gm_xs                               0.0060   1.42e-01     +
+  capex_vol_RND_xs                      0.0054   1.86e-01     +
+  gross_prof_xs                        -0.0054   1.87e-01     -
+  inv_base_xs                           0.0047   2.27e-01     +
+  shareholder_return_proxy_lag_xs       0.0034   4.77e-01     +
+  capex_vol_base_xs                    -0.0027   5.13e-01     -
+  ni_mom_xs                             0.0017   6.98e-01     +
+  gm_vol_xs                            -0.0007   8.64e-01     -
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2019-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 30,849 rows | Test: 34,474 rows
+  Base IC: 0.3449
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.3006
+  op_prof_xs                            0.0436
+  net_issuance_rate_xs                  0.0248
+  accruals_bs_ratio_xs                  0.0191
+  gross_prof_xs                         0.0172
+  capex_dep_xs                          0.0096
+  inv_base_RND_xs                       0.0066
+  inv_base_xs                           0.0051
+  rev_growth_lag_xs                     0.0049
+  sgc_rate_xs                           0.0037
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2020-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 35,059 rows | Test: 30,264 rows
+  Base IC: 0.3281
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.2833
+  op_prof_xs                            0.0410
+  net_issuance_rate_xs                  0.0205
+  accruals_bs_ratio_xs                  0.0174
+  gross_prof_xs                         0.0152
+  capex_dep_xs                          0.0081
+  rev_growth_lag_xs                     0.0050
+  inv_base_RND_xs                       0.0047
+  inv_base_xs                           0.0046
+  size_total_assets_xs                  0.0043
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2021-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 39,322 rows | Test: 26,001 rows
+  Base IC: 0.3182
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.2774
+  op_prof_xs                            0.0393
+  net_issuance_rate_xs                  0.0231
+  gross_prof_xs                         0.0197
+  accruals_bs_ratio_xs                  0.0173
+  capex_dep_xs                          0.0074
+  inv_base_RND_xs                       0.0057
+  inv_base_xs                           0.0057
+  size_total_assets_xs                  0.0046
+  sgc_rate_xs                           0.0045
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2022-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 44,021 rows | Test: 21,302 rows
+  Base IC: 0.3146
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.2755
+  op_prof_xs                            0.0445
+  gross_prof_xs                         0.0229
+  net_issuance_rate_xs                  0.0224
+  accruals_bs_ratio_xs                  0.0190
+  capex_dep_xs                          0.0069
+  inv_base_xs                           0.0054
+  rev_growth_lag_xs                     0.0054
+  size_total_assets_xs                  0.0050
+  inv_base_RND_xs                       0.0034
+
+──────────────────────────────────────────────────────────────────────
+  Training cutoff: 2023-01-01
+──────────────────────────────────────────────────────────────────────
+  Train: 49,240 rows | Test: 16,083 rows
+  Base IC: 0.3461
+  Top 10 features by MDA drop:
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.2990
+  op_prof_xs                            0.0408
+  gross_prof_xs                         0.0293
+  net_issuance_rate_xs                  0.0277
+  accruals_bs_ratio_xs                  0.0259
+  inv_base_xs                           0.0062
+  rev_mom_voladj_xs                     0.0054
+  size_total_assets_xs                  0.0053
+  sgc_rate_xs                           0.0050
+  leverage_xs                           0.0046
+
+======================================================================
+  TABLE 1 — Subperiod Stability (XGBoost)
+======================================================================
+  Cutoff           Base IC    Train     Test
+  ───────────────────────────────────────
+  2019-01-01        0.3449   30,849   34,474
+  2020-01-01        0.3281   35,059   30,264
+  2021-01-01        0.3182   39,322   26,001
+  2022-01-01        0.3146   44,021   21,302
+  2023-01-01        0.3461   49,240   16,083
+
+======================================================================
+  TABLE 2 — Feature MDA Across Cutoffs (XGBoost)
+======================================================================
+  Feature                          2019   2020   2021   2022   2023     Avg
+  ─────────────────────────────────────────────────────────────────────────
+  ocf_assets_xs                  0.3006 0.2833 0.2774 0.2755 0.2990  0.2872
+  op_prof_xs                     0.0436 0.0410 0.0393 0.0445 0.0408  0.0418
+  net_issuance_rate_xs           0.0248 0.0205 0.0231 0.0224 0.0277  0.0237
+  gross_prof_xs                  0.0172 0.0152 0.0197 0.0229 0.0293  0.0209
+  accruals_bs_ratio_xs           0.0191 0.0174 0.0173 0.0190 0.0259  0.0197
+  capex_dep_xs                   0.0096 0.0081 0.0074 0.0069 0.0040  0.0072
+  inv_base_xs                    0.0051 0.0046 0.0057 0.0054 0.0062  0.0054
+  inv_base_RND_xs                0.0066 0.0047 0.0057 0.0034 0.0046  0.0050
+  rev_growth_lag_xs              0.0049 0.0050 0.0042 0.0054 0.0043  0.0048
+  size_total_assets_xs           0.0030 0.0043 0.0046 0.0050 0.0053  0.0045
+  sgc_rate_xs                    0.0037 0.0033 0.0045 0.0028 0.0050  0.0039
+  leverage_xs                    0.0035 0.0020 0.0027 0.0025 0.0046  0.0031
+  rev_mom_voladj_xs              0.0016 0.0034 0.0022 0.0016 0.0054  0.0028
+  d_sga_sales_xs                 0.0013 0.0033 0.0019 0.0004 0.0029  0.0020
+  shareholder_return_proxy_lag_xs 0.0028 0.0021 0.0018 0.0015 0.0017  0.0020
+
+======================================================================
+  LOGISTIC REGRESSION BENCHMARK (cutoff=2020-01-01)
+======================================================================
+
+  Logit Base IC: 0.1126
+
+  Feature                                  dIC
+  ───────────────────────────────────────────
+  ocf_assets_xs                         0.0620
+  op_prof_xs                            0.0149
+  leverage_xs                           0.0144
+  inv_base_RND_xs                       0.0109
+  accruals_bs_ratio_xs                  0.0102
+  size_total_assets_xs                  0.0101
+  rev_mom_voladj_xs                     0.0090
+  net_issuance_rate_xs                  0.0035
+  om_mom_xs                             0.0020
+  inv_base_xs                           0.0018
+  ni_mom_xs                             0.0014
+  capex_dep_xs                          0.0008
+  d_leverage_xs                         0.0006
+  d_goodwill_assets_xs                  0.0005
+  shareholder_return_proxy_lag_xs       0.0005
+  ni_mom_voladj_xs                      0.0004
+  asset_growth_xs                       0.0004
+  capex_vol_RND_xs                      0.0003
+  margin_stability_score_xs             0.0003
+  cogs_mom_xs                           0.0002
+  om_vol_xs                             0.0001
+  sgc_rate_xs                           0.0001
+  om_downside_semidev_xs                0.0001
+  gm_vol_xs                             0.0000
+  gm_mom_xs                             0.0000
+  gm_downside_semidev_xs               -0.0000
+  shareholder_return_proxy_xs          -0.0000
+  cogs_rev_mom_xs                      -0.0001
+  capex_vol_advanced_xs                -0.0001
+  d_gm_xs                              -0.0002
+  rev_mom_xs                           -0.0003
+  rev_growth_lag_xs                    -0.0003
+  d_sga_sales_xs                       -0.0004
+  intangeble_vol_xs                    -0.0004
+  capex_vol_base_xs                    -0.0006
+  RND_vol_xs                           -0.0007
+  inv_blended_xs                       -0.0010
+  gross_prof_xs                        -0.0063
+
+======================================================================
+  TABLE 6 — XGBoost vs Logistic (CROA Growth, cutoff=2020)
+======================================================================
+  Model                      IC
+  ────────────────────────────
+  XGBoost                0.3281
+  Logistic Regression    0.1126
+
+  Feature                                  XGB    Logit
+  ───────────────────────────────────────────────────
+  ocf_assets_xs                         0.2833   0.0620
+  op_prof_xs                            0.0410   0.0149
+  net_issuance_rate_xs                  0.0205   0.0035
+  accruals_bs_ratio_xs                  0.0174   0.0102
+  gross_prof_xs                         0.0152  -0.0063
+  capex_dep_xs                          0.0081   0.0008
+  rev_growth_lag_xs                     0.0050  -0.0003
+  inv_base_RND_xs                       0.0047   0.0109
+  inv_base_xs                           0.0046   0.0018
+  size_total_assets_xs                  0.0043   0.0101
+  rev_mom_voladj_xs                     0.0034   0.0090
+  sgc_rate_xs                           0.0033   0.0001
+  d_sga_sales_xs                        0.0033  -0.0004
+  shareholder_return_proxy_lag_xs       0.0021   0.0005
+  leverage_xs                           0.0020   0.0144
+
+======================================================================
+  TABLE 7 — Cross-Target IC Comparison (cutoff=2020)
+======================================================================
+  Target                                XGB IC  Logit IC
+  ────────────────────────────────────────────────────
+  EPS Growth                            0.1511    0.0649
+  CROA Growth (OCF/Assets)              0.3281    0.1126

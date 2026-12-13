@@ -23,7 +23,6 @@ need to finish this one up, it is not very complicated.
 
 """
 
-def varianceEstimate(X,Y):
     
 
 if __name__=="__main__":

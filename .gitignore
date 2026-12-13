@@ -1,0 +1,28 @@
+# Data: raw EDGAR downloads (one folder per ticker; re-downloading takes ~9 hours),
+# the DuckDB database and generated tables. Inputs the code needs are kept.
+*.csv
+*.csv#
+!sector_map.csv
+!allTickers.csv
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.zip
+
+# Logs and run output
+extraction_log.txt
+reprocess_log.txt
+test_output.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows cannot open a folder named CON (reserved device name)
+/CON/
+
+# These hold hard-coded API keys. Move the keys to environment variables,
+# then remove these lines to commit the files.
+get_prices_alphavantage.py
+archive/download_simfin_benchmark.py
+archive/download_simfin_simple.py
